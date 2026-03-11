@@ -1,0 +1,1134 @@
+id,text,category,date,cleaned_text
+534,Fraud scheme involving fake cryptocurrency trading platforms,financial_fraud,17-01-2020,fraud scheme involving fake cryptocurrency trading platforms
+331,Leaked financial transaction data exposed through breached payment systems,financial_fraud,26-12-2022,leaked financial transaction data exposed through breached payment systems
+976,cybercrime group distributing stolen credit card records,financial_fraud,02-01-2021,cybercrime group distributing stolen credit card records
+1042,cybercriminal market listing compromised banking accounts,financial_fraud,18-08-2023,cybercriminal market listing compromised banking accounts
+291,Fraudulent banking portal requesting account update information,phishing,16-08-2024,fraudulent banking portal requesting account update information
+725,enterprise login authentication tokens circulating online,credential_leak,20-01-2020,enterprise login authentication tokens circulating online
+815,enterprise database snapshot shared on underground market,database_dump,22-05-2024,enterprise database snapshot shared on underground market
+392,Fraud campaign targeting online banking customers through malicious links,financial_fraud,06-07-2024,fraud campaign targeting online banking customers through malicious links
+111,Unauthorized wire transfer attempts using compromised banking credentials,financial_fraud,07-12-2020,unauthorized wire transfer attempts using compromised banking credentials
+306,7.5M user records exposed in Tech sector breach via poor security,database_dump,26-12-2020,7.5m user records exposed in tech sector breach via poor security
+188,Web data breach exposing 6M records caused by hacked,database_dump,10-07-2025,web data breach exposing 6m records caused by hacked
+988,underground forum offering hacked financial accounts,financial_fraud,13-08-2020,underground forum offering hacked financial accounts
+1022,compromised financial credentials circulating online,financial_fraud,23-06-2020,compromised financial credentials circulating online
+628,enterprise access credentials listed on hacking forum,credential_leak,24-05-2025,enterprise access credentials listed on hacking forum
+106,Game data breach exposing 350K records caused by hacked,database_dump,16-10-2021,game data breach exposing 350k records caused by hacked
+1083,phishing portal impersonating online payment platform,phishing,21-06-2020,phishing portal impersonating online payment platform
+575,Fraudulent PayPal account credentials with active balance being traded,financial_fraud,25-06-2021,fraudulent paypal account credentials with active balance being traded
+654,enterprise account credentials obtained through malware logs,credential_leak,13-11-2025,enterprise account credentials obtained through malware logs
+918,company client records dataset leak exposed online,database_dump,14-02-2021,company client records dataset leak exposed online
+1270,file encryption malware attacking corporate infrastructure,ransomware,19-06-2023,file encryption malware attacking corporate infrastructure
+1168,counterfeit website harvesting digital wallet credentials,phishing,14-02-2024,counterfeit website harvesting digital wallet credentials
+326,Enterprise systems compromised by ransomware operators,ransomware,24-08-2022,enterprise systems compromised by ransomware operators
+683,employee portal login credentials exposed online,credential_leak,08-10-2022,employee portal login credentials exposed online
+344,Company infrastructure targeted by ransomware operators,ransomware,21-04-2022,company infrastructure targeted by ransomware operators
+398,Web database dump - 5M records leaked via hacked,database_dump,01-12-2023,web database dump 5m records leaked via hacked
+323,Web database dump - 420K records leaked via accidentally published,database_dump,04-02-2023,web database dump 420k records leaked via accidentally published
+498,Corporate IT infrastructure attacked with encryption malware,ransomware,23-11-2022,corporate it infrastructure attacked with encryption malware
+13,Scam landing page using tracking parameters to collect user information,phishing,28-08-2025,scam landing page using tracking parameters to collect user information
+441,Web data breach exposing 68.6M records caused by hacked,database_dump,09-02-2020,web data breach exposing 68.6m records caused by hacked
+175,Government database dump - 55M records leaked via hacked,database_dump,19-07-2022,government database dump 55m records leaked via hacked
+855,corporate system data dump containing account records,database_dump,18-05-2024,corporate system data dump containing account records
+177,Corporate database infrastructure compromised by encryption attack,ransomware,27-01-2020,corporate database infrastructure compromised by encryption attack
+375,Fake customer support portal requesting account credentials,phishing,27-05-2022,fake customer support portal requesting account credentials
+346,Messaging App data breach exposing 162M records caused by hacked,database_dump,25-02-2023,messaging app data breach exposing 162m records caused by hacked
+1063,compromised banking login credentials used for financial fraud,financial_fraud,19-06-2025,compromised banking login credentials used for financial fraud
+1108,phishing page collecting corporate login credentials,phishing,11-01-2020,phishing page collecting corporate login credentials
+673,enterprise user credentials shared on underground marketplace,credential_leak,04-07-2021,enterprise user credentials shared on underground marketplace
+493,Telecoms data breach exposing 1.5M records caused by hacked,database_dump,13-01-2020,telecoms data breach exposing 1.5m records caused by hacked
+293,Military data breach exposing 76M records caused by stolen media,database_dump,13-11-2025,military data breach exposing 76m records caused by stolen media
+1111,malicious phishing page targeting online payment users,phishing,23-11-2025,malicious phishing page targeting online payment users
+1140,phishing site mimicking financial institution login,phishing,25-09-2020,phishing site mimicking financial institution login
+644,cloud admin credentials exposed after security incident,credential_leak,24-11-2021,cloud admin credentials exposed after security incident
+1235,ransomware malware encrypting enterprise infrastructure,ransomware,17-04-2025,ransomware malware encrypting enterprise infrastructure
+966,cybercrime marketplace selling hacked digital wallet credentials,financial_fraud,06-07-2021,cybercrime marketplace selling hacked digital wallet credentials
+754,enterprise user authentication credentials leaked online,credential_leak,19-02-2024,enterprise user authentication credentials leaked online
+1214,enterprise systems locked after ransomware infiltration,ransomware,17-04-2024,enterprise systems locked after ransomware infiltration
+730,corporate login credentials circulating online,credential_leak,22-06-2020,corporate login credentials circulating online
+605,database of stolen user passwords circulating online,credential_leak,17-12-2023,database of stolen user passwords circulating online
+631,enterprise login sessions exposed after security breach,credential_leak,20-05-2020,enterprise login sessions exposed after security breach
+745,corporate login authentication tokens leaked online,credential_leak,12-07-2021,corporate login authentication tokens leaked online
+904,company records database leak exposing enterprise client accounts,database_dump,14-03-2020,company records database leak exposing enterprise client accounts
+108,Security alert phishing page designed for password harvesting,phishing,14-12-2023,security alert phishing page designed for password harvesting
+58,Obfuscated phishing domain used for credential capture,phishing,18-02-2020,obfuscated phishing domain used for credential capture
+252,Company servers encrypted by advanced malware infection,ransomware,14-07-2020,company servers encrypted by advanced malware infection
+401,Leaked financial authentication tokens used for account takeover,financial_fraud,15-02-2023,leaked financial authentication tokens used for account takeover
+154,Enterprise storage infrastructure targeted by ransomware malware,ransomware,27-09-2022,enterprise storage infrastructure targeted by ransomware malware
+908,corporate system client records dataset shared online,database_dump,05-10-2025,corporate system client records dataset shared online
+747,corporate enterprise authentication passwords leaked online,credential_leak,22-02-2023,corporate enterprise authentication passwords leaked online
+80,4.5M user records exposed in Healthcare sector breach via hacked,database_dump,27-07-2024,4.5m user records exposed in healthcare sector breach via hacked
+716,corporate authentication credentials exposed online,credential_leak,13-05-2024,corporate authentication credentials exposed online
+561,Web database dump - 412.2M records leaked via poor security,database_dump,09-03-2022,web database dump 412.2m records leaked via poor security
+28,Social Network database dump - 50M records leaked via poor security,database_dump,20-10-2025,social network database dump 50m records leaked via poor security
+749,corporate authentication tokens circulating online,credential_leak,17-11-2023,corporate authentication tokens circulating online
+1016,cybercrime forum advertising stolen credit card details,financial_fraud,13-11-2024,cybercrime forum advertising stolen credit card details
+439,Corporate networks disabled by malicious encryption attack,ransomware,28-07-2025,corporate networks disabled by malicious encryption attack
+675,enterprise administrator passwords harvested through malware,credential_leak,13-06-2021,enterprise administrator passwords harvested through malware
+435,Company infrastructure breached by ransomware attackers,ransomware,14-10-2024,company infrastructure breached by ransomware attackers
+27,Fraudulent website asking users to confirm account information for refunds,phishing,17-09-2024,fraudulent website asking users to confirm account information for refunds
+1218,ransomware infection targeting enterprise data centers,ransomware,03-11-2023,ransomware infection targeting enterprise data centers
+343,Financial data breach exposing 360.1K records caused by hacked,database_dump,25-08-2022,financial data breach exposing 360.1k records caused by hacked
+277,Social Network database dump - 540M records leaked via poor security,database_dump,06-11-2025,social network database dump 540m records leaked via poor security
+1117,fake security alert page requesting account login,phishing,26-10-2025,fake security alert page requesting account login
+275,Randomized phishing domain hosting credential harvesting pages,phishing,06-08-2023,randomized phishing domain hosting credential harvesting pages
+1112,phishing website requesting credit card verification,phishing,11-07-2021,phishing website requesting credit card verification
+714,database containing compromised enterprise user credentials,credential_leak,06-06-2024,database containing compromised enterprise user credentials
+828,company database breach exposing customer details,database_dump,15-09-2025,company database breach exposing customer details
+667,stolen enterprise login combinations circulating online,credential_leak,12-08-2023,stolen enterprise login combinations circulating online
+22,Enterprise network compromised by ransomware toolkit,ransomware,02-05-2022,enterprise network compromised by ransomware toolkit
+1102,fraudulent login portal collecting banking credentials,phishing,09-04-2023,fraudulent login portal collecting banking credentials
+176,Fake payment verification phishing page,phishing,13-09-2025,fake payment verification phishing page
+459,Ransomware malware encrypting enterprise document storage,ransomware,25-03-2025,ransomware malware encrypting enterprise document storage
+750,enterprise login authentication passwords leaked online,credential_leak,06-09-2024,enterprise login authentication passwords leaked online
+444,Suspicious online store potentially used for phishing or payment fraud,phishing,16-10-2021,suspicious online store potentially used for phishing or payment fraud
+795,leaked database containing customer account information,database_dump,22-09-2024,leaked database containing customer account information
+850,enterprise account records database exposed online,database_dump,05-10-2025,enterprise account records database exposed online
+1160,phishing page requesting password confirmation,phishing,24-04-2020,phishing page requesting password confirmation
+1256,enterprise servers disabled by ransomware toolkit,ransomware,19-03-2025,enterprise servers disabled by ransomware toolkit
+874,enterprise database snapshot containing account records exposed,database_dump,12-08-2023,enterprise database snapshot containing account records exposed
+143,Corporate network systems encrypted by ransomware malware,ransomware,02-02-2021,corporate network systems encrypted by ransomware malware
+1201,ransomware deployment encrypting enterprise databases,ransomware,05-09-2025,ransomware deployment encrypting enterprise databases
+388,Company infrastructure attacked by ransomware deployment,ransomware,23-10-2023,company infrastructure attacked by ransomware deployment
+394,Ransomware deployment targeting enterprise storage systems,ransomware,07-11-2024,ransomware deployment targeting enterprise storage systems
+518,Healthcare database dump - 2.2M records leaked via hacked,database_dump,10-08-2021,healthcare database dump 2.2m records leaked via hacked
+190,Randomly generated phishing domain used for credential harvesting,phishing,16-01-2022,randomly generated phishing domain used for credential harvesting
+616,stolen administrator login credentials from web applications,credential_leak,20-02-2022,stolen administrator login credentials from web applications
+195,Financial data breach exposing 150K records caused by poor security,database_dump,20-06-2022,financial data breach exposing 150k records caused by poor security
+1029,cybercrime platform trading hacked banking profiles,financial_fraud,09-11-2021,cybercrime platform trading hacked banking profiles
+270,"12.4M user records exposed in Tech, Retail sector breach via accidental exposure",database_dump,13-05-2025,12.4m user records exposed in tech retail sector breach via accidental exposure
+340,Fake subscription renewal page requesting payment details,phishing,14-07-2020,fake subscription renewal page requesting payment details
+640,stolen webmail account passwords circulating online,credential_leak,03-07-2020,stolen webmail account passwords circulating online
+187,Enterprise network compromised during ransomware attack,ransomware,20-08-2022,enterprise network compromised during ransomware attack
+520,Financial database dump - 3M records leaked via hacked,database_dump,28-01-2020,financial database dump 3m records leaked via hacked
+892,enterprise user records database circulating online,database_dump,22-11-2023,enterprise user records database circulating online
+1090,fraudulent login page mimicking government portal,phishing,05-02-2022,fraudulent login page mimicking government portal
+238,Corporate email login phishing kit targeting employee credentials,phishing,09-04-2021,corporate email login phishing kit targeting employee credentials
+1038,illegal distribution of stolen financial login credentials,financial_fraud,06-11-2022,illegal distribution of stolen financial login credentials
+713,enterprise login passwords harvested through credential stealer,credential_leak,22-05-2021,enterprise login passwords harvested through credential stealer
+728,enterprise user login passwords harvested through malware,credential_leak,17-07-2021,enterprise user login passwords harvested through malware
+832,breached corporate database exposing client records,database_dump,16-12-2024,breached corporate database exposing client records
+645,rdp login passwords leaked from enterprise systems,credential_leak,18-10-2024,rdp login passwords leaked from enterprise systems
+470,Healthcare data breach exposing 1.1M records caused by hacked,database_dump,10-06-2020,healthcare data breach exposing 1.1m records caused by hacked
+141,Fraud toolkit designed to bypass financial security verification,financial_fraud,21-07-2025,fraud toolkit designed to bypass financial security verification
+943,enterprise corporate client database snapshot leaked,database_dump,15-04-2021,enterprise corporate client database snapshot leaked
+859,enterprise database containing company user accounts leaked,database_dump,16-07-2023,enterprise database containing company user accounts leaked
+553,Social media login phishing kit with administrative control panel,phishing,17-11-2025,social media login phishing kit with administrative control panel
+1098,fake identity verification website requesting passwords,phishing,25-04-2020,fake identity verification website requesting passwords
+551,Web data breach exposing 8M records caused by hacked,database_dump,06-01-2023,web data breach exposing 8m records caused by hacked
+118,Malicious domain impersonating online shopping services,phishing,28-04-2022,malicious domain impersonating online shopping services
+875,corporate internal dataset shared on hacking forums,database_dump,08-10-2022,corporate internal dataset shared on hacking forums
+40,Company storage servers locked by encryption malware,ransomware,03-01-2022,company storage servers locked by encryption malware
+228,Online marketplace offering stolen prepaid card information,financial_fraud,26-08-2023,online marketplace offering stolen prepaid card information
+4,Enterprise network infected with encryption malware,ransomware,18-12-2020,enterprise network infected with encryption malware
+17,Unauthorized access to financial accounts offered on underground forum,financial_fraud,23-01-2021,unauthorized access to financial accounts offered on underground forum
+1191,ransomware infection spreading through enterprise networks,ransomware,11-09-2021,ransomware infection spreading through enterprise networks
+1217,enterprise servers attacked with encryption malware,ransomware,28-03-2025,enterprise servers attacked with encryption malware
+702,employee portal login credentials circulating online,credential_leak,18-08-2020,employee portal login credentials circulating online
+926,database export exposing corporate enterprise accounts,database_dump,16-09-2022,database export exposing corporate enterprise accounts
+383,Leaked financial user records including payment and identity information,financial_fraud,11-02-2023,leaked financial user records including payment and identity information
+1081,malicious website requesting password confirmation,phishing,26-12-2022,malicious website requesting password confirmation
+537,Transport data breach exposing 9M records caused by hacked,database_dump,15-11-2023,transport data breach exposing 9m records caused by hacked
+378,1M user records exposed in Web sector breach via hacked,database_dump,18-01-2024,1m user records exposed in web sector breach via hacked
+1053,cybercrime forum offering compromised payment gateway accounts,financial_fraud,04-12-2022,cybercrime forum offering compromised payment gateway accounts
+651,enterprise authentication credentials shared on hacking forum,credential_leak,05-01-2022,enterprise authentication credentials shared on hacking forum
+665,corporate email passwords harvested through phishing campaign,credential_leak,10-01-2023,corporate email passwords harvested through phishing campaign
+140,Financial data breach exposing 2.5M records caused by inside job,database_dump,27-05-2024,financial data breach exposing 2.5m records caused by inside job
+727,corporate authentication credentials circulating online,credential_leak,22-02-2021,corporate authentication credentials circulating online
+1208,file encryption malware locking enterprise servers,ransomware,11-03-2024,file encryption malware locking enterprise servers
+350,Corporate file systems locked by data encryption attack,ransomware,26-03-2022,corporate file systems locked by data encryption attack
+613,vpn access credentials to corporate network exposed,credential_leak,22-10-2025,vpn access credentials to corporate network exposed
+720,database containing corporate authentication credentials,credential_leak,05-10-2021,database containing corporate authentication credentials
+32,Healthcare database dump - 100K records leaked via stolen computer,database_dump,22-05-2022,healthcare database dump 100k records leaked via stolen computer
+1123,fraudulent domain collecting login credentials,phishing,27-10-2021,fraudulent domain collecting login credentials
+91,Malicious software encrypting corporate backup storage,ransomware,23-02-2025,malicious software encrypting corporate backup storage
+834,database of internal company accounts exposed,database_dump,23-05-2024,database of internal company accounts exposed
+891,company database archive containing account records leaked,database_dump,04-08-2020,company database archive containing account records leaked
+30,Company servers locked during ransomware deployment,ransomware,07-04-2022,company servers locked during ransomware deployment
+516,Fraudulent login page pretending to be banking verification system,phishing,16-02-2022,fraudulent login page pretending to be banking verification system
+253,Enterprise networks compromised during ransomware deployment,ransomware,07-05-2023,enterprise networks compromised during ransomware deployment
+496,Stolen credit card dump containing CVV and billing details available for sale,financial_fraud,09-03-2021,stolen credit card dump containing cvv and billing details available for sale
+1033,cybercrime forum selling stolen payment gateway credentials,financial_fraud,13-11-2025,cybercrime forum selling stolen payment gateway credentials
+842,enterprise system database dump exposed online,database_dump,21-04-2025,enterprise system database dump exposed online
+416,50M user records exposed in Web sector breach via hacked,database_dump,04-10-2023,50m user records exposed in web sector breach via hacked
+1021,cybercrime marketplace offering hacked merchant login accounts,financial_fraud,02-09-2024,cybercrime marketplace offering hacked merchant login accounts
+412,Unauthorized access to online banking portals offered on cybercrime marketplace,financial_fraud,28-04-2023,unauthorized access to online banking portals offered on cybercrime marketplace
+803,leaked corporate dataset containing internal information,database_dump,18-11-2020,leaked corporate dataset containing internal information
+569,Ransomware campaign spreading across enterprise networks,ransomware,21-10-2024,ransomware campaign spreading across enterprise networks
+1019,stolen banking account credentials used for unauthorized payments,financial_fraud,11-08-2024,stolen banking account credentials used for unauthorized payments
+1184,corporate network infected with data encryption malware,ransomware,17-04-2022,corporate network infected with data encryption malware
+800,breached company database exposing account details,database_dump,18-07-2020,breached company database exposing account details
+825,corporate user database circulating online,database_dump,06-05-2024,corporate user database circulating online
+1254,enterprise file systems encrypted during ransomware breach,ransomware,21-03-2025,enterprise file systems encrypted during ransomware breach
+73,Corporate network infiltrated for ransomware attack preparation,ransomware,17-08-2023,corporate network infiltrated for ransomware attack preparation
+1162,malicious authentication portal collecting login credentials,phishing,10-01-2021,malicious authentication portal collecting login credentials
+1036,cybercrime marketplace selling stolen financial authentication tokens,financial_fraud,19-04-2025,cybercrime marketplace selling stolen financial authentication tokens
+364,Bank login credentials harvested through malware campaign,financial_fraud,25-12-2020,bank login credentials harvested through malware campaign
+729,database containing enterprise authentication passwords,credential_leak,04-06-2021,database containing enterprise authentication passwords
+1157,malicious website imitating payment authentication page,phishing,13-02-2020,malicious website imitating payment authentication page
+353,Enterprise file storage locked during ransomware deployment,ransomware,15-07-2022,enterprise file storage locked during ransomware deployment
+1159,fake online banking login portal harvesting credentials,phishing,05-04-2023,fake online banking login portal harvesting credentials
+165,Fake payment service login page stealing email and password,phishing,13-06-2023,fake payment service login page stealing email and password
+134,Randomly generated phishing domain hosting credential harvesting pages,phishing,11-03-2022,randomly generated phishing domain hosting credential harvesting pages
+247,Fake cloud storage login page stealing account credentials,phishing,22-02-2023,fake cloud storage login page stealing account credentials
+676,corporate system login credentials leaked online,credential_leak,18-09-2025,corporate system login credentials leaked online
+1216,corporate systems compromised by file locking malware,ransomware,02-08-2023,corporate systems compromised by file locking malware
+1096,fraudulent domain hosting credential harvesting form,phishing,22-06-2020,fraudulent domain hosting credential harvesting form
+1203,corporate backup infrastructure encrypted by malware,ransomware,18-03-2024,corporate backup infrastructure encrypted by malware
+977,compromised financial service accounts traded online,financial_fraud,24-05-2022,compromised financial service accounts traded online
+619,webmail credential combinations shared on hacking marketplace,credential_leak,10-11-2024,webmail credential combinations shared on hacking marketplace
+31,Phishing website designed to steal login and personal information,phishing,14-07-2025,phishing website designed to steal login and personal information
+356,Suspicious marketing redirect page potentially used for phishing,phishing,28-11-2020,suspicious marketing redirect page potentially used for phishing
+858,corporate database records exposed during breach,database_dump,23-05-2024,corporate database records exposed during breach
+307,Fraud scheme distributing fake investment opportunities to steal funds,financial_fraud,20-04-2023,fraud scheme distributing fake investment opportunities to steal funds
+797,large dataset of user accounts leaked online,database_dump,14-03-2025,large dataset of user accounts leaked online
+105,Enterprise systems attacked by data locking malware,ransomware,02-11-2021,enterprise systems attacked by data locking malware
+1175,corporate network systems locked by file encryption malware,ransomware,23-06-2024,corporate network systems locked by file encryption malware
+466,Cybercriminals selling access to compromised investment accounts,financial_fraud,17-12-2022,cybercriminals selling access to compromised investment accounts
+689,enterprise login authentication credentials leaked,credential_leak,27-05-2022,enterprise login authentication credentials leaked
+598,Enterprise systems attacked by ransomware deployment,ransomware,09-03-2020,enterprise systems attacked by ransomware deployment
+865,enterprise system database archive exposed online,database_dump,02-11-2022,enterprise system database archive exposed online
+426,Underground forum listing hacked financial accounts with available balances,financial_fraud,24-10-2025,underground forum listing hacked financial accounts with available balances
+201,Corporate networks attacked by malicious encryption malware,ransomware,23-09-2021,corporate networks attacked by malicious encryption malware
+785,enterprise authentication passwords circulating online,credential_leak,20-05-2022,enterprise authentication passwords circulating online
+1248,enterprise systems attacked by ransomware operators,ransomware,09-06-2025,enterprise systems attacked by ransomware operators
+63,Fake account verification page targeting personal information,phishing,03-09-2024,fake account verification page targeting personal information
+173,Enterprise infrastructure infected with data encryption malware,ransomware,16-04-2023,enterprise infrastructure infected with data encryption malware
+538,Corporate databases encrypted during ransomware attack,ransomware,06-04-2021,corporate databases encrypted during ransomware attack
+1252,enterprise systems rendered inaccessible after encryption attack,ransomware,24-06-2025,enterprise systems rendered inaccessible after encryption attack
+109,Military data breach exposing 131K records caused by stolen computer,database_dump,28-09-2022,military data breach exposing 131k records caused by stolen computer
+278,30M user records exposed in Retail sector breach via hacked,database_dump,26-07-2024,30m user records exposed in retail sector breach via hacked
+877,leaked corporate repository containing company records,database_dump,01-04-2025,leaked corporate repository containing company records
+125,Financial database dump - 5M records leaked via hacked,database_dump,08-07-2025,financial database dump 5m records leaked via hacked
+512,corporate email combo list containing thousands of employee accounts,credential_leak,28-08-2025,corporate email combo list containing thousands of employee accounts
+945,cybercrime forum selling hacked online banking accounts,financial_fraud,23-04-2021,cybercrime forum selling hacked online banking accounts
+1152,phishing website requesting user authentication credentials,phishing,22-11-2021,phishing website requesting user authentication credentials
+203,1.5M user records exposed in Web sector breach via hacked,database_dump,28-12-2025,1.5m user records exposed in web sector breach via hacked
+438,Financial database dump - 400K records leaked via hacked,database_dump,09-06-2020,financial database dump 400k records leaked via hacked
+629,corporate portal passwords harvested through phishing attack,credential_leak,09-01-2020,corporate portal passwords harvested through phishing attack
+302,Compromised online payment accounts used for unauthorized purchases,financial_fraud,09-08-2024,compromised online payment accounts used for unauthorized purchases
+655,web service login credentials exposed after breach,credential_leak,14-08-2024,web service login credentials exposed after breach
+26,Digital wallet phishing page collecting private access keys,phishing,05-01-2020,digital wallet phishing page collecting private access keys
+18,Fake security alert page redirecting users to credential harvesting form,phishing,08-08-2023,fake security alert page redirecting users to credential harvesting form
+981,cybercrime forum selling stolen digital wallet credentials,financial_fraud,06-03-2021,cybercrime forum selling stolen digital wallet credentials
+286,Fraudulent login page pretending to be official banking portal,phishing,09-04-2021,fraudulent login page pretending to be official banking portal
+508,Malware encrypting enterprise document storage systems,ransomware,21-07-2025,malware encrypting enterprise document storage systems
+1026,fraudsters selling stolen credit card authentication data,financial_fraud,22-09-2020,fraudsters selling stolen credit card authentication data
+794,corporate database dump exposing internal customer records,database_dump,21-07-2023,corporate database dump exposing internal customer records
+717,enterprise system login passwords circulating online,credential_leak,07-03-2024,enterprise system login passwords circulating online
+611,compromised enterprise login credentials circulating online,credential_leak,26-07-2020,compromised enterprise login credentials circulating online
+524,"Government, Healthcare data breach exposing 8.3M records caused by hacked",database_dump,28-12-2025,government healthcare data breach exposing 8.3m records caused by hacked
+809,database containing internal user records leaked,database_dump,15-06-2022,database containing internal user records leaked
+1232,enterprise systems infected with ransomware toolkit,ransomware,11-09-2022,enterprise systems infected with ransomware toolkit
+271,Corporate networks infected with ransomware malware,ransomware,25-05-2024,corporate networks infected with ransomware malware
+1177,ransomware attack disabling enterprise storage infrastructure,ransomware,07-08-2021,ransomware attack disabling enterprise storage infrastructure
+953,stolen financial account credentials circulating online,financial_fraud,02-10-2024,stolen financial account credentials circulating online
+296,Business workspace login phishing page targeting enterprise users,phishing,16-10-2024,business workspace login phishing page targeting enterprise users
+66,Enterprise infrastructure compromised by encryption malware attack,ransomware,18-09-2025,enterprise infrastructure compromised by encryption malware attack
+637,employee login credentials exposed on underground forum,credential_leak,11-04-2021,employee login credentials exposed on underground forum
+1046,cybercrime group distributing stolen online banking login credentials,financial_fraud,16-09-2020,cybercrime group distributing stolen online banking login credentials
+1010,compromised credit card records traded on cybercrime forums,financial_fraud,18-06-2020,compromised credit card records traded on cybercrime forums
+738,enterprise administrator login passwords circulating online,credential_leak,19-02-2025,enterprise administrator login passwords circulating online
+893,corporate client information database leak exposed,database_dump,04-02-2021,corporate client information database leak exposed
+158,Cybercrime forum listing compromised payment accounts ready for exploitation,financial_fraud,08-04-2024,cybercrime forum listing compromised payment accounts ready for exploitation
+1225,enterprise network databases encrypted by malware,ransomware,19-03-2023,enterprise network databases encrypted by malware
+607,employee portal login credentials harvested through malware,credential_leak,22-06-2021,employee portal login credentials harvested through malware
+1188,corporate systems disabled by ransomware encryption attack,ransomware,05-11-2023,corporate systems disabled by ransomware encryption attack
+731,enterprise administrator authentication credentials exposed online,credential_leak,05-06-2020,enterprise administrator authentication credentials exposed online
+358,Enterprise IT systems compromised by malicious encryption malware,ransomware,07-08-2025,enterprise it systems compromised by malicious encryption malware
+380,885M user records exposed in Financial Service Company sector breach via poor security,database_dump,26-06-2023,885m user records exposed in financial service company sector breach via poor security
+533,Stolen credit card numbers being distributed for illegal transactions,financial_fraud,12-04-2022,stolen credit card numbers being distributed for illegal transactions
+477,Illicit trading of stolen financial authentication tokens on cybercrime platforms,financial_fraud,13-02-2023,illicit trading of stolen financial authentication tokens on cybercrime platforms
+341,Corporate infrastructure targeted by ransomware malware,ransomware,08-10-2025,corporate infrastructure targeted by ransomware malware
+194,Healthcare database dump - 514.3K records leaked via lost computer,database_dump,19-01-2021,healthcare database dump 514.3k records leaked via lost computer
+770,corporate enterprise login credentials leaked online,credential_leak,15-09-2021,corporate enterprise login credentials leaked online
+483,Online gambling themed website redirecting users to fraudulent login pages,phishing,14-10-2023,online gambling themed website redirecting users to fraudulent login pages
+406,Phishing website impersonating an ecommerce marketplace,phishing,07-12-2022,phishing website impersonating an ecommerce marketplace
+560,Unauthorized wire transfer fraud targeting corporate bank accounts,financial_fraud,04-05-2020,unauthorized wire transfer fraud targeting corporate bank accounts
+169,Phishing website impersonating marketplace advertisement services,phishing,26-02-2020,phishing website impersonating marketplace advertisement services
+1171,malicious domain hosting fake login interface,phishing,25-05-2021,malicious domain hosting fake login interface
+1264,enterprise file servers compromised by ransomware malware,ransomware,07-12-2022,enterprise file servers compromised by ransomware malware
+138,Corporate infrastructure attacked with file locking malware,ransomware,18-10-2022,corporate infrastructure attacked with file locking malware
+202,Fraudulent banking authentication page collecting passwords,phishing,12-10-2024,fraudulent banking authentication page collecting passwords
+325,Corporate storage servers compromised by malicious encryption,ransomware,26-10-2023,corporate storage servers compromised by malicious encryption
+184,Phishing site pretending to be an online payment gateway,phishing,13-02-2023,phishing site pretending to be an online payment gateway
+587,Malicious website requesting email and password verification,phishing,21-12-2021,malicious website requesting email and password verification
+1004,underground market offering compromised banking profiles,financial_fraud,25-10-2020,underground market offering compromised banking profiles
+936,corporate enterprise data repository archive exposed online,database_dump,08-09-2020,corporate enterprise data repository archive exposed online
+355,Fraudsters selling access to compromised merchant payment accounts,financial_fraud,15-08-2020,fraudsters selling access to compromised merchant payment accounts
+1135,counterfeit website collecting customer login information,phishing,09-03-2024,counterfeit website collecting customer login information
+700,corporate admin login passwords shared online,credential_leak,06-10-2023,corporate admin login passwords shared online
+335,Stolen banking login combinations collected through malware infections,financial_fraud,07-06-2024,stolen banking login combinations collected through malware infections
+205,461.1K user records exposed in Retail sector breach via hacked,database_dump,22-09-2021,461.1k user records exposed in retail sector breach via hacked
+1031,fraud network distributing stolen financial account data,financial_fraud,28-11-2024,fraud network distributing stolen financial account data
+46,Fullz package containing SSN and bank details for Financial Fraud,financial_fraud,17-10-2025,fullz package containing ssn and bank details for financial fraud
+35,Company servers locked by file locking malware,ransomware,07-07-2025,company servers locked by file locking malware
+900,corporate dataset containing enterprise customer accounts leaked,database_dump,03-04-2021,corporate dataset containing enterprise customer accounts leaked
+848,database archive containing enterprise user information leaked,database_dump,08-03-2020,database archive containing enterprise user information leaked
+885,corporate system records database circulating online,database_dump,20-09-2021,corporate system records database circulating online
+967,compromised financial accounts traded on underground forum,financial_fraud,17-12-2024,compromised financial accounts traded on underground forum
+1091,malicious website requesting banking verification details,phishing,15-10-2022,malicious website requesting banking verification details
+472,Financial database dump - 2.6M records leaked via lost media,database_dump,11-07-2023,financial database dump 2.6m records leaked via lost media
+856,company database snapshot exposing user information,database_dump,03-10-2022,company database snapshot exposing user information
+701,enterprise authentication passwords obtained through phishing,credential_leak,19-06-2023,enterprise authentication passwords obtained through phishing
+411,Advertising data breach exposing 75K records caused by hacked,database_dump,20-07-2022,advertising data breach exposing 75k records caused by hacked
+458,267M user records exposed in Social Network sector breach via poor security,database_dump,19-09-2024,267m user records exposed in social network sector breach via poor security
+1120,malicious website requesting password update,phishing,08-03-2023,malicious website requesting password update
+741,corporate enterprise login passwords leaked,credential_leak,07-04-2025,corporate enterprise login passwords leaked
+986,cybercriminal marketplace selling stolen payment credentials,financial_fraud,23-05-2021,cybercriminal marketplace selling stolen payment credentials
+887,corporate internal dataset exposing enterprise user accounts,database_dump,13-03-2020,corporate internal dataset exposing enterprise user accounts
+1271,enterprise database servers encrypted by ransomware malware,ransomware,07-01-2020,enterprise database servers encrypted by ransomware malware
+857,enterprise data storage repository leak exposing profiles,database_dump,08-05-2022,enterprise data storage repository leak exposing profiles
+798,corporate database leak exposing employee information,database_dump,09-05-2020,corporate database leak exposing employee information
+1067,malicious website imitating payment gateway authentication,phishing,12-11-2022,malicious website imitating payment gateway authentication
+911,enterprise database dump containing corporate account information,database_dump,17-05-2021,enterprise database dump containing corporate account information
+486,Web data breach exposing 32M records caused by hacked,database_dump,27-07-2022,web data breach exposing 32m records caused by hacked
+89,Ransomware operators targeting enterprise storage systems,ransomware,15-10-2023,ransomware operators targeting enterprise storage systems
+866,leaked corporate dataset exposing internal records,database_dump,20-09-2025,leaked corporate dataset exposing internal records
+913,enterprise account database snapshot circulating online,database_dump,08-04-2025,enterprise account database snapshot circulating online
+1266,enterprise storage infrastructure attacked by encryption malware,ransomware,06-06-2025,enterprise storage infrastructure attacked by encryption malware
+448,Suspicious redirect page leading to fake banking authentication,phishing,18-10-2024,suspicious redirect page leading to fake banking authentication
+9,Phishing page impersonating email service login portal,phishing,08-01-2025,phishing page impersonating email service login portal
+1174,enterprise servers encrypted by ransomware malware,ransomware,28-02-2020,enterprise servers encrypted by ransomware malware
+1176,malicious software encrypting company file servers,ransomware,12-10-2022,malicious software encrypting company file servers
+1121,fake login system impersonating banking website,phishing,12-07-2025,fake login system impersonating banking website
+1107,malicious login website imitating enterprise platform,phishing,08-04-2025,malicious login website imitating enterprise platform
+1178,corporate database servers encrypted during ransomware attack,ransomware,08-04-2022,corporate database servers encrypted during ransomware attack
+1194,malicious encryption software locking enterprise files,ransomware,13-11-2020,malicious encryption software locking enterprise files
+407,Malicious encryption program spreading across corporate networks,ransomware,12-04-2022,malicious encryption program spreading across corporate networks
+1236,corporate network infected with ransomware program,ransomware,21-01-2022,corporate network infected with ransomware program
+935,enterprise company client database snapshot leaked online,database_dump,20-05-2021,enterprise company client database snapshot leaked online
+185,Malicious website imitating popular email service login,phishing,13-03-2023,malicious website imitating popular email service login
+463,Healthcare data breach exposing 4M records caused by lost media,database_dump,04-07-2020,healthcare data breach exposing 4m records caused by lost media
+762,enterprise login tokens leaked online,credential_leak,26-08-2024,enterprise login tokens leaked online
+641,admin login credentials harvested from breached websites,credential_leak,12-12-2021,admin login credentials harvested from breached websites
+53,Fake verification page targeting email credentials,phishing,23-12-2022,fake verification page targeting email credentials
+313,Phishing campaign targeting users through fake login portals,phishing,02-09-2024,phishing campaign targeting users through fake login portals
+368,Financial database dump - 8.5M records leaked via inside job,database_dump,22-06-2023,financial database dump 8.5m records leaked via inside job
+570,Corporate database systems encrypted by malware infection,ransomware,13-04-2022,corporate database systems encrypted by malware infection
+1182,malicious encryption malware targeting corporate servers,ransomware,21-07-2023,malicious encryption malware targeting corporate servers
+979,stolen payment card records used for financial fraud,financial_fraud,01-04-2024,stolen payment card records used for financial fraud
+952,fraud network distributing stolen payment card data,financial_fraud,15-10-2023,fraud network distributing stolen payment card data
+666,enterprise admin portal credentials leaked online,credential_leak,08-12-2024,enterprise admin portal credentials leaked online
+450,Corporate network encryption triggered by ransomware malware,ransomware,19-03-2025,corporate network encryption triggered by ransomware malware
+869,enterprise internal records database leak exposed,database_dump,23-10-2025,enterprise internal records database leak exposed
+504,Fake marketplace login page designed to steal customer credentials,phishing,23-02-2023,fake marketplace login page designed to steal customer credentials
+235,Fraudulent login verification phishing page,phishing,25-06-2023,fraudulent login verification phishing page
+1056,cybercriminal group distributing stolen digital wallet authentication credentials,financial_fraud,28-10-2020,cybercriminal group distributing stolen digital wallet authentication credentials
+318,Stolen digital wallet credentials prepared for fraudulent fund transfers,financial_fraud,20-11-2023,stolen digital wallet credentials prepared for fraudulent fund transfers
+910,corporate internal records dataset circulating online,database_dump,05-06-2024,corporate internal records dataset circulating online
+615,employee email credentials shared on cybercrime forum,credential_leak,03-03-2024,employee email credentials shared on cybercrime forum
+601,corporate vpn credentials leaked from enterprise network,credential_leak,20-01-2025,corporate vpn credentials leaked from enterprise network
+315,Leaked database containing cardholder billing and transaction information,financial_fraud,03-09-2021,leaked database containing cardholder billing and transaction information
+334,Compromised prepaid card data available on cybercrime marketplace,financial_fraud,24-10-2024,compromised prepaid card data available on cybercrime marketplace
+146,Compromised banking session cookies used for account takeover,financial_fraud,19-05-2021,compromised banking session cookies used for account takeover
+975,underground forum advertising hacked payment accounts,financial_fraud,13-04-2020,underground forum advertising hacked payment accounts
+710,corporate enterprise login credentials circulating online,credential_leak,16-06-2025,corporate enterprise login credentials circulating online
+1189,enterprise data centers infected with encryption malware,ransomware,22-01-2020,enterprise data centers infected with encryption malware
+320,Enterprise servers compromised by encryption malware tool,ransomware,26-03-2024,enterprise servers compromised by encryption malware tool
+852,database export from enterprise system leaked online,database_dump,06-08-2023,database export from enterprise system leaked online
+119,Malicious domain clone used for credential harvesting,phishing,14-06-2021,malicious domain clone used for credential harvesting
+208,Malicious marketplace domain clone used for credential harvesting,phishing,01-06-2025,malicious marketplace domain clone used for credential harvesting
+345,Phishing website impersonating ecommerce marketplace login,phishing,23-07-2024,phishing website impersonating ecommerce marketplace login
+56,Malicious encryption tool spreading across enterprise networks,ransomware,11-05-2023,malicious encryption tool spreading across enterprise networks
+881,corporate internal database records exposed online,database_dump,27-02-2023,corporate internal database records exposed online
+736,enterprise user authentication passwords exposed online,credential_leak,07-02-2023,enterprise user authentication passwords exposed online
+456,Stolen credit card information bundled with cardholder identity details,financial_fraud,03-10-2024,stolen credit card information bundled with cardholder identity details
+1000,compromised payment service accounts circulating online,financial_fraud,04-10-2025,compromised payment service accounts circulating online
+262,Fraudsters offering access to compromised financial service portals,financial_fraud,23-09-2020,fraudsters offering access to compromised financial service portals
+403,Phishing website impersonating cryptocurrency exchange login page,phishing,01-01-2020,phishing website impersonating cryptocurrency exchange login page
+234,Enterprise networks disabled by encryption malware infection,ransomware,21-03-2025,enterprise networks disabled by encryption malware infection
+1268,corporate servers locked by data encryption malware,ransomware,03-02-2025,corporate servers locked by data encryption malware
+961,cybercriminal market listing hacked merchant accounts,financial_fraud,24-09-2021,cybercriminal market listing hacked merchant accounts
+663,enterprise login passwords obtained through malware infection,credential_leak,28-08-2020,enterprise login passwords obtained through malware infection
+25,Energy database dump - 11.1M records leaked via inside job,database_dump,21-11-2025,energy database dump 11.1m records leaked via inside job
+543,160K user records exposed in Healthcare sector breach via stolen media,database_dump,20-04-2025,160k user records exposed in healthcare sector breach via stolen media
+62,Leaked database containing thousands of debit card records,financial_fraud,27-05-2020,leaked database containing thousands of debit card records
+174,Enterprise networks attacked with ransomware toolkit,ransomware,21-09-2024,enterprise networks attacked with ransomware toolkit
+1015,fraudsters selling compromised online payment service accounts,financial_fraud,09-05-2020,fraudsters selling compromised online payment service accounts
+1132,fraudulent authentication portal requesting password,phishing,16-02-2022,fraudulent authentication portal requesting password
+7,Unauthorized login credentials for financial portals advertised in cybercrime markets,financial_fraud,23-02-2025,unauthorized login credentials for financial portals advertised in cybercrime markets
+1080,counterfeit login website impersonating financial institution,phishing,02-12-2022,counterfeit login website impersonating financial institution
+298,Local Search data breach exposing 100M records caused by unprotected api,database_dump,22-02-2024,local search data breach exposing 100m records caused by unprotected api
+671,rdp credentials circulating in cybercrime forums,credential_leak,02-03-2025,rdp credentials circulating in cybercrime forums
+566,Enterprise backup systems compromised by encryption malware,ransomware,04-08-2020,enterprise backup systems compromised by encryption malware
+915,enterprise client records dataset leaked online,database_dump,21-09-2022,enterprise client records dataset leaked online
+499,Leaked database of debit card numbers and expiry dates from payment breach,financial_fraud,21-11-2023,leaked database of debit card numbers and expiry dates from payment breach
+591,Healthcare database dump - 130K records leaked via hacked,database_dump,11-08-2024,healthcare database dump 130k records leaked via hacked
+316,Company network servers locked by malicious encryption malware,ransomware,27-04-2021,company network servers locked by malicious encryption malware
+295,9M user records exposed in Government sector breach via hacked,database_dump,03-10-2023,9m user records exposed in government sector breach via hacked
+922,corporate enterprise account database snapshot leaked online,database_dump,21-01-2021,corporate enterprise account database snapshot leaked online
+209,Healthcare data breach exposing 91K records caused by poor security,database_dump,13-10-2025,healthcare data breach exposing 91k records caused by poor security
+921,enterprise system records dataset circulating online,database_dump,18-12-2020,enterprise system records dataset circulating online
+55,Fraudulent cryptocurrency exchange page requesting wallet credentials,phishing,10-01-2023,fraudulent cryptocurrency exchange page requesting wallet credentials
+653,corporate admin credentials circulating in cybercrime marketplace,credential_leak,18-07-2024,corporate admin credentials circulating in cybercrime marketplace
+974,fraudsters selling stolen banking authentication credentials,financial_fraud,17-03-2023,fraudsters selling stolen banking authentication credentials
+806,enterprise data repository exposed online,database_dump,18-11-2021,enterprise data repository exposed online
+1136,phishing campaign distributing fake password reset links,phishing,17-07-2021,phishing campaign distributing fake password reset links
+1272,corporate backup storage locked during ransomware attack,ransomware,08-08-2024,corporate backup storage locked during ransomware attack
+259,Fake online payment login page designed to steal credentials,phishing,26-09-2023,fake online payment login page designed to steal credentials
+168,Enterprise database servers targeted by ransomware malware,ransomware,09-03-2020,enterprise database servers targeted by ransomware malware
+733,corporate authentication passwords circulating online,credential_leak,14-07-2022,corporate authentication passwords circulating online
+226,Telecoms database dump - 113K records leaked via stolen computer,database_dump,19-11-2021,telecoms database dump 113k records leaked via stolen computer
+998,fraud network distributing hacked banking session credentials,financial_fraud,03-04-2021,fraud network distributing hacked banking session credentials
+454,Ransomware operators targeting internal corporate infrastructure,ransomware,09-08-2025,ransomware operators targeting internal corporate infrastructure
+1243,enterprise systems compromised by encryption malware,ransomware,10-10-2024,enterprise systems compromised by encryption malware
+686,stolen corporate email passwords shared on hacking forums,credential_leak,23-02-2024,stolen corporate email passwords shared on hacking forums
+415,Enterprise storage systems disabled by encryption malware,ransomware,03-01-2023,enterprise storage systems disabled by encryption malware
+984,stolen financial data shared on cybercrime forum,financial_fraud,05-03-2021,stolen financial data shared on cybercrime forum
+639,enterprise credentials extracted from credential stealer logs,credential_leak,18-07-2020,enterprise credentials extracted from credential stealer logs
+460,Enterprise backup systems attacked by ransomware deployment,ransomware,15-07-2025,enterprise backup systems attacked by ransomware deployment
+947,fraud marketplace distributing stolen debit card numbers,financial_fraud,10-07-2023,fraud marketplace distributing stolen debit card numbers
+1238,file locking malware targeting enterprise storage systems,ransomware,28-12-2025,file locking malware targeting enterprise storage systems
+1197,malware spreading across corporate networks encrypting files,ransomware,12-05-2024,malware spreading across corporate networks encrypting files
+579,Fake financial service website designed to steal user data,phishing,25-01-2024,fake financial service website designed to steal user data
+522,Fake login portal targeting banking customers,phishing,24-12-2025,fake login portal targeting banking customers
+223,Suspicious redirect page designed to capture login information,phishing,08-09-2022,suspicious redirect page designed to capture login information
+492,Phishing campaign using cloned financial service websites,phishing,15-01-2022,phishing campaign using cloned financial service websites
+182,Corporate infrastructure compromised by file locking malware,ransomware,16-05-2024,corporate infrastructure compromised by file locking malware
+99,Web data breach exposing 145M records caused by hacked,database_dump,01-07-2021,web data breach exposing 145m records caused by hacked
+425,Fake email service login page stealing user credentials,phishing,10-02-2022,fake email service login page stealing user credentials
+385,Healthcare data breach exposing 180.1K records caused by stolen media,database_dump,13-03-2020,healthcare data breach exposing 180.1k records caused by stolen media
+999,cybercriminal market trading stolen debit card data,financial_fraud,05-02-2024,cybercriminal market trading stolen debit card data
+559,Humanitarian database dump - 515K records leaked via unknown,database_dump,24-12-2022,humanitarian database dump 515k records leaked via unknown
+888,database containing enterprise system account records leaked,database_dump,10-01-2021,database containing enterprise system account records leaked
+352,Enterprise backup servers locked by ransomware malware,ransomware,07-03-2025,enterprise backup servers locked by ransomware malware
+662,corporate network access credentials leaked online,credential_leak,23-01-2022,corporate network access credentials leaked online
+97,Underground market listing hacked PayPal and Stripe accounts,financial_fraud,09-08-2025,underground market listing hacked paypal and stripe accounts
+230,Financial data breach exposing 40M records caused by hacked,database_dump,02-09-2024,financial data breach exposing 40m records caused by hacked
+1073,fake payment verification website requesting personal data,phishing,17-07-2020,fake payment verification website requesting personal data
+246,Compromised financial application credentials used for illegal transfers,financial_fraud,08-07-2022,compromised financial application credentials used for illegal transfers
+718,corporate administrator login credentials harvested through malware,credential_leak,25-09-2020,corporate administrator login credentials harvested through malware
+511,Healthcare data breach exposing 105.5K records caused by lost computer,database_dump,22-12-2020,healthcare data breach exposing 105.5k records caused by lost computer
+954,illegal sale of compromised credit card databases,financial_fraud,26-09-2022,illegal sale of compromised credit card databases
+708,enterprise login tokens harvested through malware,credential_leak,22-03-2025,enterprise login tokens harvested through malware
+284,Educational platform student account credentials leaked online,credential_leak,07-10-2022,educational platform student account credentials leaked online
+276,Financial Fraud toolkit used to bypass banking security verification,financial_fraud,17-02-2021,financial fraud toolkit used to bypass banking security verification
+1027,underground market listing compromised digital payment accounts,financial_fraud,23-05-2020,underground market listing compromised digital payment accounts
+636,database of leaked corporate email accounts,credential_leak,20-02-2020,database of leaked corporate email accounts
+147,Corporate database infrastructure attacked by ransomware malware,ransomware,24-12-2020,corporate database infrastructure attacked by ransomware malware
+886,enterprise client account database shared online,database_dump,14-04-2024,enterprise client account database shared online
+1097,malicious login portal targeting corporate employees,phishing,09-03-2024,malicious login portal targeting corporate employees
+1133,phishing website impersonating government service login,phishing,07-01-2023,phishing website impersonating government service login
+1054,stolen credit card authentication records circulating online,financial_fraud,23-09-2024,stolen credit card authentication records circulating online
+224,Company file systems encrypted by ransomware attack,ransomware,03-04-2022,company file systems encrypted by ransomware attack
+506,Ransomware malware targeting corporate database servers,ransomware,18-02-2023,ransomware malware targeting corporate database servers
+706,enterprise authentication credentials exposed online,credential_leak,21-02-2024,enterprise authentication credentials exposed online
+525,Fraudulent website mimicking payment gateway requesting card details,phishing,05-02-2024,fraudulent website mimicking payment gateway requesting card details
+572,Fake streaming platform login page capturing credentials,phishing,20-07-2024,fake streaming platform login page capturing credentials
+1138,fraudulent website requesting account security confirmation,phishing,17-11-2021,fraudulent website requesting account security confirmation
+1246,malicious encryption malware targeting enterprise servers,ransomware,14-06-2024,malicious encryption malware targeting enterprise servers
+57,Stolen payment card data packaged with personal identity details for fraud,financial_fraud,28-06-2025,stolen payment card data packaged with personal identity details for fraud
+816,database archive containing user profiles exposed,database_dump,04-05-2022,database archive containing user profiles exposed
+1199,corporate storage systems locked by encryption malware,ransomware,14-06-2020,corporate storage systems locked by encryption malware
+363,Stolen financial customer records available for identity fraud,financial_fraud,25-04-2024,stolen financial customer records available for identity fraud
+528,Enterprise systems rendered inaccessible by encryption malware,ransomware,25-09-2025,enterprise systems rendered inaccessible by encryption malware
+1128,malicious site requesting account verification credentials,phishing,12-09-2025,malicious site requesting account verification credentials
+542,Compromised merchant payment processing accounts for sale,financial_fraud,23-05-2025,compromised merchant payment processing accounts for sale
+1231,malware encrypting company databases and file storage,ransomware,14-05-2021,malware encrypting company databases and file storage
+724,corporate portal authentication credentials exposed online,credential_leak,18-07-2020,corporate portal authentication credentials exposed online
+989,stolen payment card details circulating in cybercrime markets,financial_fraud,16-07-2023,stolen payment card details circulating in cybercrime markets
+614,remote desktop credentials to enterprise systems leaked,credential_leak,01-11-2025,remote desktop credentials to enterprise systems leaked
+596,Phishing redirect page capturing login credentials,phishing,11-04-2020,phishing redirect page capturing login credentials
+680,corporate web portal login credentials leaked,credential_leak,22-10-2020,corporate web portal login credentials leaked
+836,enterprise database backup exposed online,database_dump,22-07-2023,enterprise database backup exposed online
+248,Company networks infected with data locking malware,ransomware,05-06-2020,company networks infected with data locking malware
+261,Web database dump - 270M records leaked via hacked,database_dump,12-03-2024,web database dump 270m records leaked via hacked
+929,enterprise data storage repository dataset exposed online,database_dump,05-09-2022,enterprise data storage repository dataset exposed online
+940,company enterprise database dump circulating online,database_dump,04-01-2023,company enterprise database dump circulating online
+42,Corporate systems disabled after encryption malware infection,ransomware,22-03-2021,corporate systems disabled after encryption malware infection
+942,corporate enterprise records dataset leak circulating online,database_dump,28-10-2021,corporate enterprise records dataset leak circulating online
+113,social media account credentials collected from recent breaches,credential_leak,26-09-2021,social media account credentials collected from recent breaches
+19,Compromised online banking accounts listed with account balance details,financial_fraud,25-09-2022,compromised online banking accounts listed with account balance details
+231,Healthcare database dump - 6.7K records leaked via inside job,database_dump,20-07-2023,healthcare database dump 6.7k records leaked via inside job
+965,fraud group distributing compromised payment card records,financial_fraud,10-08-2020,fraud group distributing compromised payment card records
+802,enterprise data dump exposing user profiles,database_dump,06-03-2023,enterprise data dump exposing user profiles
+839,enterprise internal data repository exposed online,database_dump,20-08-2025,enterprise internal data repository exposed online
+621,cloud storage account credentials circulating online,credential_leak,27-01-2020,cloud storage account credentials circulating online
+1244,corporate infrastructure encrypted by ransomware toolkit,ransomware,07-05-2022,corporate infrastructure encrypted by ransomware toolkit
+1012,cybercriminal group distributing stolen financial records,financial_fraud,20-08-2020,cybercriminal group distributing stolen financial records
+883,database dump containing company client profiles leaked,database_dump,03-01-2022,database dump containing company client profiles leaked
+390,Fraudulent purchase confirmation phishing page targeting online shoppers,phishing,24-02-2023,fraudulent purchase confirmation phishing page targeting online shoppers
+339,Retail database dump - 800K records leaked via stolen computer,database_dump,08-12-2023,retail database dump 800k records leaked via stolen computer
+1148,phishing portal imitating online payment system,phishing,13-03-2021,phishing portal imitating online payment system
+812,database of internal company documents leaked,database_dump,14-04-2024,database of internal company documents leaked
+693,corporate vpn login passwords harvested through malware,credential_leak,14-03-2024,corporate vpn login passwords harvested through malware
+1118,phishing domain impersonating payment processor login,phishing,05-07-2024,phishing domain impersonating payment processor login
+1018,illegal trading of hacked financial transaction accounts,financial_fraud,10-11-2024,illegal trading of hacked financial transaction accounts
+1037,compromised online banking accounts traded online,financial_fraud,19-10-2023,compromised online banking accounts traded online
+102,Compromised digital wallet accounts ready for unauthorized transfers,financial_fraud,19-06-2022,compromised digital wallet accounts ready for unauthorized transfers
+978,fraud marketplace listing stolen debit card information,financial_fraud,09-05-2021,fraud marketplace listing stolen debit card information
+987,compromised banking accounts listed for illegal transactions,financial_fraud,07-09-2023,compromised banking accounts listed for illegal transactions
+1169,fake login page requesting enterprise account verification,phishing,15-05-2023,fake login page requesting enterprise account verification
+167,Enterprise systems attacked by file locking malware campaign,ransomware,13-09-2025,enterprise systems attacked by file locking malware campaign
+1227,malicious software encrypting enterprise servers,ransomware,11-11-2023,malicious software encrypting enterprise servers
+767,enterprise authentication credentials circulating online,credential_leak,20-07-2023,enterprise authentication credentials circulating online
+181,Financial identity packages containing bank login and personal information,financial_fraud,22-06-2024,financial identity packages containing bank login and personal information
+437,Web data breach exposing 140M records caused by hacked,database_dump,05-04-2024,web data breach exposing 140m records caused by hacked
+289,Corporate databases rendered inaccessible by encryption malware,ransomware,19-04-2022,corporate databases rendered inaccessible by encryption malware
+950,compromised payment gateway accounts offered for fraud,financial_fraud,22-01-2021,compromised payment gateway accounts offered for fraud
+674,database containing compromised enterprise login accounts,credential_leak,15-12-2021,database containing compromised enterprise login accounts
+292,Unauthorized transfers performed using stolen banking credentials,financial_fraud,19-06-2020,unauthorized transfers performed using stolen banking credentials
+565,Corporate backup systems locked by ransomware malware,ransomware,12-12-2023,corporate backup systems locked by ransomware malware
+620,database of compromised enterprise passwords posted online,credential_leak,09-03-2022,database of compromised enterprise passwords posted online
+67,Compromised financial accounts obtained through phishing attacks,financial_fraud,14-08-2023,compromised financial accounts obtained through phishing attacks
+116,Compromised PayPal accounts with balance ready for transfer,financial_fraud,28-03-2024,compromised paypal accounts with balance ready for transfer
+868,corporate user records database circulating online,database_dump,10-09-2021,corporate user records database circulating online
+742,enterprise user authentication tokens circulating online,credential_leak,21-02-2023,enterprise user authentication tokens circulating online
+360,Corporate networks infected with ransomware encryption tool,ransomware,20-10-2020,corporate networks infected with ransomware encryption tool
+753,corporate login passwords circulating online,credential_leak,22-08-2020,corporate login passwords circulating online
+274,Social Network data breach exposing 500K records caused by poor security,database_dump,08-06-2025,social network data breach exposing 500k records caused by poor security
+873,database containing internal enterprise data leaked,database_dump,20-07-2022,database containing internal enterprise data leaked
+1265,corporate systems encrypted during ransomware deployment,ransomware,08-09-2021,corporate systems encrypted during ransomware deployment
+972,cybercriminal marketplace trading stolen financial data,financial_fraud,13-02-2025,cybercriminal marketplace trading stolen financial data
+548,Company networks encrypted by malware campaign,ransomware,02-07-2022,company networks encrypted by malware campaign
+287,Database containing financial customer records exposed online,financial_fraud,02-12-2021,database containing financial customer records exposed online
+338,Malicious phishing page hosted on suspicious domain collecting user details,phishing,08-01-2024,malicious phishing page hosted on suspicious domain collecting user details
+821,leaked enterprise data containing internal records,database_dump,07-03-2021,leaked enterprise data containing internal records
+1190,file encryption malware attacking corporate storage servers,ransomware,20-11-2024,file encryption malware attacking corporate storage servers
+712,corporate user passwords circulating online,credential_leak,27-03-2022,corporate user passwords circulating online
+1058,illegal marketplace advertising hacked financial account access,financial_fraud,03-12-2025,illegal marketplace advertising hacked financial account access
+1032,illegal marketplace advertising hacked banking accounts,financial_fraud,25-04-2025,illegal marketplace advertising hacked banking accounts
+39,E-commerce customer login credentials extracted from breach,credential_leak,10-02-2021,e commerce customer login credentials extracted from breach
+777,enterprise authentication tokens circulating online,credential_leak,11-07-2025,enterprise authentication tokens circulating online
+1249,file encryption malware locking enterprise databases,ransomware,15-02-2021,file encryption malware locking enterprise databases
+993,stolen banking credentials circulating in hacking communities,financial_fraud,10-09-2020,stolen banking credentials circulating in hacking communities
+652,employee portal passwords extracted through phishing attack,credential_leak,03-04-2024,employee portal passwords extracted through phishing attack
+241,Enterprise network storage encrypted during malware attack,ransomware,10-02-2024,enterprise network storage encrypted during malware attack
+991,cybercrime marketplace listing stolen financial identities,financial_fraud,02-01-2023,cybercrime marketplace listing stolen financial identities
+68,Enterprise storage systems locked by ransomware attack,ransomware,17-03-2024,enterprise storage systems locked by ransomware attack
+145,Corporate backup servers attacked by file locking malware,ransomware,26-11-2021,corporate backup servers attacked by file locking malware
+44,Fake account verification phishing template targeting users,phishing,23-09-2021,fake account verification phishing template targeting users
+405,Fraudulent website requesting banking password reset,phishing,04-12-2025,fraudulent website requesting banking password reset
+995,illegal marketplace distributing stolen credit card records,financial_fraud,10-06-2022,illegal marketplace distributing stolen credit card records
+890,enterprise internal user profile dataset exposed online,database_dump,12-07-2023,enterprise internal user profile dataset exposed online
+647,enterprise employee passwords shared on underground market,credential_leak,10-08-2024,enterprise employee passwords shared on underground market
+841,database containing company user information leaked,database_dump,17-03-2024,database containing company user information leaked
+204,Fraud scheme using stolen financial identities for unauthorized transactions,financial_fraud,18-06-2022,fraud scheme using stolen financial identities for unauthorized transactions
+574,43.4M user records exposed in Web sector breach via hacked,database_dump,27-02-2020,43.4m user records exposed in web sector breach via hacked
+107,Malware encrypting internal enterprise document storage,ransomware,28-02-2020,malware encrypting internal enterprise document storage
+1089,phishing portal impersonating cloud storage login,phishing,14-08-2025,phishing portal impersonating cloud storage login
+1239,ransomware attack compromising enterprise databases,ransomware,22-02-2024,ransomware attack compromising enterprise databases
+606,corporate webmail credentials shared on underground forum,credential_leak,25-07-2021,corporate webmail credentials shared on underground forum
+1202,malicious ransomware program disabling company systems,ransomware,19-05-2020,malicious ransomware program disabling company systems
+101,Enterprise systems compromised by ransomware malware,ransomware,07-09-2020,enterprise systems compromised by ransomware malware
+85,Malware encrypting company servers across enterprise networks,ransomware,01-09-2023,malware encrypting company servers across enterprise networks
+1088,fake customer support page requesting account login,phishing,18-01-2025,fake customer support page requesting account login
+583,Academic data breach exposing 125K records caused by hacked,database_dump,07-03-2021,academic data breach exposing 125k records caused by hacked
+547,Phishing site offering account recovery service while collecting passwords,phishing,04-11-2023,phishing site offering account recovery service while collecting passwords
+705,database containing corporate login authentication tokens,credential_leak,01-02-2024,database containing corporate login authentication tokens
+726,employee enterprise passwords leaked online,credential_leak,14-09-2024,employee enterprise passwords leaked online
+905,enterprise system dataset containing internal profiles leaked,database_dump,17-06-2024,enterprise system dataset containing internal profiles leaked
+199,Impersonated marketplace login page used to steal passwords,phishing,21-03-2023,impersonated marketplace login page used to steal passwords
+562,Enterprise storage systems locked by malicious encryption software,ransomware,07-01-2022,enterprise storage systems locked by malicious encryption software
+429,Enterprise database infrastructure locked by ransomware malware,ransomware,18-03-2023,enterprise database infrastructure locked by ransomware malware
+1205,malware encrypting corporate network storage,ransomware,06-05-2024,malware encrypting corporate network storage
+1263,enterprise data servers locked by ransomware program,ransomware,23-04-2021,enterprise data servers locked by ransomware program
+593,Company storage servers encrypted during ransomware campaign,ransomware,21-07-2023,company storage servers encrypted during ransomware campaign
+657,enterprise authentication tokens circulating on underground forum,credential_leak,24-08-2023,enterprise authentication tokens circulating on underground forum
+1260,malicious ransomware attack targeting corporate servers,ransomware,24-09-2025,malicious ransomware attack targeting corporate servers
+879,corporate database containing user account data circulating,database_dump,18-01-2025,corporate database containing user account data circulating
+932,company enterprise records repository leak exposing profiles,database_dump,11-02-2024,company enterprise records repository leak exposing profiles
+698,enterprise login credentials harvested from malware infection,credential_leak,16-11-2025,enterprise login credentials harvested from malware infection
+1158,fraudulent portal requesting account verification data,phishing,14-05-2024,fraudulent portal requesting account verification data
+595,Government database dump - 100K records leaked via stolen computer,database_dump,04-12-2020,government database dump 100k records leaked via stolen computer
+193,Healthcare data breach exposing 531.4K records caused by hacked,database_dump,28-01-2025,healthcare data breach exposing 531.4k records caused by hacked
+602,rdp login credentials to internal servers shared online,credential_leak,04-03-2021,rdp login credentials to internal servers shared online
+1233,corporate network storage encrypted by malicious malware,ransomware,14-06-2021,corporate network storage encrypted by malicious malware
+849,corporate database records circulating in cybercrime community,database_dump,25-07-2025,corporate database records circulating in cybercrime community
+1229,corporate systems disabled after encryption attack,ransomware,27-02-2024,corporate systems disabled after encryption attack
+931,enterprise internal client records dataset leaked online,database_dump,17-07-2020,enterprise internal client records dataset leaked online
+557,Retail database dump - 56M records leaked via hacked,database_dump,22-03-2021,retail database dump 56m records leaked via hacked
+242,Stolen payment card information bundled with billing addresses,financial_fraud,15-11-2022,stolen payment card information bundled with billing addresses
+479,Cybercriminals selling access to online banking dashboards,financial_fraud,10-08-2024,cybercriminals selling access to online banking dashboards
+322,Malicious phishing page hosted on compromised website targeting credentials,phishing,24-01-2022,malicious phishing page hosted on compromised website targeting credentials
+1082,fake account recovery page harvesting user credentials,phishing,05-03-2020,fake account recovery page harvesting user credentials
+1070,fraudulent account verification page harvesting credentials,phishing,22-01-2024,fraudulent account verification page harvesting credentials
+1050,fraud group distributing stolen banking session authentication tokens,financial_fraud,24-07-2024,fraud group distributing stolen banking session authentication tokens
+281,Fraudulent online shopping portal phishing campaign,phishing,28-02-2022,fraudulent online shopping portal phishing campaign
+924,corporate internal user records database circulating online,database_dump,12-02-2023,corporate internal user records database circulating online
+476,Enterprise file systems encrypted by ransomware malware,ransomware,24-12-2022,enterprise file systems encrypted by ransomware malware
+299,Corporate file servers disabled by encryption malware attack,ransomware,21-06-2025,corporate file servers disabled by encryption malware attack
+827,database of account profiles leaked online,database_dump,09-05-2022,database of account profiles leaked online
+899,database dump containing enterprise internal records,database_dump,24-04-2020,database dump containing enterprise internal records
+618,enterprise login credentials extracted from malware logs,credential_leak,02-08-2023,enterprise login credentials extracted from malware logs
+1212,malicious ransomware campaign targeting enterprise servers,ransomware,24-10-2025,malicious ransomware campaign targeting enterprise servers
+755,database containing enterprise login authentication tokens,credential_leak,13-02-2020,database containing enterprise login authentication tokens
+862,enterprise records dataset shared on underground forum,database_dump,27-03-2022,enterprise records dataset shared on underground forum
+1061,stolen payment account information circulating online,financial_fraud,17-06-2023,stolen payment account information circulating online
+1041,stolen financial identity records circulating online,financial_fraud,01-03-2020,stolen financial identity records circulating online
+1095,phishing page impersonating payment gateway account login,phishing,14-09-2021,phishing page impersonating payment gateway account login
+824,leaked records database containing corporate user accounts,database_dump,24-12-2021,leaked records database containing corporate user accounts
+872,enterprise data storage database leak exposing profiles,database_dump,01-05-2025,enterprise data storage database leak exposing profiles
+897,corporate account records dataset circulating online,database_dump,06-07-2023,corporate account records dataset circulating online
+1195,ransomware campaign targeting corporate server infrastructure,ransomware,24-03-2023,ransomware campaign targeting corporate server infrastructure
+1094,fake authentication portal imitating banking service,phishing,16-07-2024,fake authentication portal imitating banking service
+626,compromised admin credentials for enterprise dashboard,credential_leak,13-04-2023,compromised admin credentials for enterprise dashboard
+422,Healthcare data breach exposing 25K records caused by hacked,database_dump,06-04-2021,healthcare data breach exposing 25k records caused by hacked
+1143,malicious login portal harvesting enterprise credentials,phishing,14-06-2021,malicious login portal harvesting enterprise credentials
+324,Stolen financial customer database containing cardholder records,financial_fraud,27-05-2020,stolen financial customer database containing cardholder records
+1180,file locking malware spreading across corporate networks,ransomware,04-03-2022,file locking malware spreading across corporate networks
+1002,cybercrime platform listing hacked financial accounts,financial_fraud,07-06-2022,cybercrime platform listing hacked financial accounts
+808,leaked corporate data archive shared online,database_dump,16-07-2025,leaked corporate data archive shared online
+51,Phishing page pretending to be courier tracking service requesting personal data,phishing,14-04-2020,phishing page pretending to be courier tracking service requesting personal data
+1035,fraud group distributing hacked payment processor accounts,financial_fraud,23-02-2020,fraud group distributing hacked payment processor accounts
+1119,counterfeit login portal harvesting account credentials,phishing,05-12-2021,counterfeit login portal harvesting account credentials
+801,corporate database records circulating on underground forum,database_dump,26-12-2022,corporate database records circulating on underground forum
+1222,file locking malware encrypting corporate data storage,ransomware,09-01-2022,file locking malware encrypting corporate data storage
+14,Fake social media login page stealing user credentials,phishing,09-04-2024,fake social media login page stealing user credentials
+963,compromised payment processor accounts circulating online,financial_fraud,02-07-2020,compromised payment processor accounts circulating online
+766,corporate login authentication credentials leaked online,credential_leak,12-11-2022,corporate login authentication credentials leaked online
+960,fraud operation targeting online payment platforms,financial_fraud,15-01-2022,fraud operation targeting online payment platforms
+840,leaked corporate database containing employee profiles,database_dump,27-03-2023,leaked corporate database containing employee profiles
+1007,cybercrime marketplace selling hacked payment service accounts,financial_fraud,17-12-2021,cybercrime marketplace selling hacked payment service accounts
+1179,enterprise systems locked after malware encryption campaign,ransomware,06-07-2022,enterprise systems locked after malware encryption campaign
+928,corporate company account database snapshot leaked,database_dump,13-09-2021,corporate company account database snapshot leaked
+1065,phishing website impersonating financial service portal,phishing,02-07-2021,phishing website impersonating financial service portal
+317,Fraudsters selling access to hacked financial service accounts on hidden forums,financial_fraud,06-11-2024,fraudsters selling access to hacked financial service accounts on hidden forums
+903,enterprise database containing corporate user profiles exposed,database_dump,18-11-2020,enterprise database containing corporate user profiles exposed
+870,company data repository containing user information leaked,database_dump,01-06-2022,company data repository containing user information leaked
+431,Telecoms database dump - 2M records leaked via inside job,database_dump,12-10-2023,telecoms database dump 2m records leaked via inside job
+617,corporate account passwords harvested through phishing campaign,credential_leak,04-12-2020,corporate account passwords harvested through phishing campaign
+1072,phishing email directing users to counterfeit banking portal,phishing,24-10-2021,phishing email directing users to counterfeit banking portal
+925,enterprise company records dataset leak exposed online,database_dump,16-06-2021,enterprise company records dataset leak exposed online
+153,4M user records exposed in Telecoms sector breach via hacked,database_dump,24-04-2024,4m user records exposed in telecoms sector breach via hacked
+1044,compromised financial authentication credentials circulating online,financial_fraud,03-04-2021,compromised financial authentication credentials circulating online
+155,Leaked financial transaction records from breached payment system,financial_fraud,17-10-2023,leaked financial transaction records from breached payment system
+301,Cybercriminals selling compromised financial account access,financial_fraud,02-10-2022,cybercriminals selling compromised financial account access
+530,"163.1M user records exposed in Financial, Credit Reporting sector breach via poor security",database_dump,03-09-2025,163.1m user records exposed in financial credit reporting sector breach via poor security
+1185,enterprise file storage systems locked by ransomware,ransomware,11-07-2020,enterprise file storage systems locked by ransomware
+1234,enterprise file servers attacked by encryption malware,ransomware,03-06-2025,enterprise file servers attacked by encryption malware
+1059,cybercrime platform trading stolen banking authentication records,financial_fraud,08-08-2025,cybercrime platform trading stolen banking authentication records
+384,10M user records exposed in Web sector breach via hacked,database_dump,07-06-2022,10m user records exposed in web sector breach via hacked
+826,enterprise data repository leak exposing internal information,database_dump,02-06-2022,enterprise data repository leak exposing internal information
+1163,phishing website targeting enterprise employees,phishing,06-03-2023,phishing website targeting enterprise employees
+1262,corporate infrastructure infected by encryption malware,ransomware,17-12-2024,corporate infrastructure infected by encryption malware
+303,Leaked financial login credentials collected through malware campaigns,financial_fraud,08-11-2024,leaked financial login credentials collected through malware campaigns
+357,Fake marketplace login page designed to steal credentials,phishing,02-08-2022,fake marketplace login page designed to steal credentials
+670,enterprise ssh credentials exposed after breach,credential_leak,14-04-2021,enterprise ssh credentials exposed after breach
+1071,malicious domain redirecting users to fake login form,phishing,01-12-2020,malicious domain redirecting users to fake login form
+282,Telecoms data breach exposing 15M records caused by hacked,database_dump,13-12-2021,telecoms data breach exposing 15m records caused by hacked
+541,Malicious phishing page hosted on suspicious domain collecting user information,phishing,18-02-2021,malicious phishing page hosted on suspicious domain collecting user information
+329,Fraudulent payment gateway credentials leaked on dark web forum,financial_fraud,14-02-2020,fraudulent payment gateway credentials leaked on dark web forum
+982,fraud operation targeting online banking systems,financial_fraud,20-03-2020,fraud operation targeting online banking systems
+130,Corporate storage servers compromised by ransomware operators,ransomware,23-12-2025,corporate storage servers compromised by ransomware operators
+646,corporate database credentials extracted during breach,credential_leak,23-08-2022,corporate database credentials extracted during breach
+34,Fraud marketplace selling compromised mobile banking credentials,financial_fraud,16-03-2022,fraud marketplace selling compromised mobile banking credentials
+927,enterprise client database archive circulating online,database_dump,05-12-2021,enterprise client database archive circulating online
+864,corporate data warehouse leak containing account information,database_dump,10-04-2023,corporate data warehouse leak containing account information
+1100,counterfeit login page mimicking financial platform,phishing,06-08-2020,counterfeit login page mimicking financial platform
+1142,counterfeit portal impersonating ecommerce login page,phishing,20-12-2020,counterfeit portal impersonating ecommerce login page
+417,Ransomware malware spreading across enterprise networks,ransomware,05-05-2022,ransomware malware spreading across enterprise networks
+255,Social Network database dump - 1.5M records leaked via accidentally uploaded,database_dump,06-05-2025,social network database dump 1.5m records leaked via accidentally uploaded
+1092,phishing email containing fake login confirmation link,phishing,08-02-2020,phishing email containing fake login confirmation link
+480,Fraudulent login form targeting social media accounts,phishing,13-12-2020,fraudulent login form targeting social media accounts
+461,Company servers compromised for ransomware deployment,ransomware,18-09-2020,company servers compromised for ransomware deployment
+819,enterprise customer records database leaked,database_dump,16-10-2021,enterprise customer records database leaked
+623,rdp access credentials for corporate systems available,credential_leak,26-05-2024,rdp access credentials for corporate systems available
+861,corporate data repository containing user records leaked,database_dump,28-10-2024,corporate data repository containing user records leaked
+92,Fraudsters distributing malware designed to steal banking credentials,financial_fraud,11-08-2025,fraudsters distributing malware designed to steal banking credentials
+863,database backup leak exposing corporate customer data,database_dump,11-08-2025,database backup leak exposing corporate customer data
+1048,stolen financial login accounts circulating in cybercrime markets,financial_fraud,19-07-2022,stolen financial login accounts circulating in cybercrime markets
+86,Social Network data breach exposing 200M records caused by poor security,database_dump,07-10-2024,social network data breach exposing 200m records caused by poor security
+1206,enterprise servers compromised by encryption malware,ransomware,27-01-2024,enterprise servers compromised by encryption malware
+250,Financial database dump - 60K records leaked via hacked,database_dump,02-12-2022,financial database dump 60k records leaked via hacked
+1210,corporate systems infected with ransomware malware,ransomware,16-04-2021,corporate systems infected with ransomware malware
+969,stolen credit card data circulating on cybercrime platforms,financial_fraud,21-08-2023,stolen credit card data circulating on cybercrime platforms
+968,illegal distribution of stolen banking login information,financial_fraud,01-09-2021,illegal distribution of stolen banking login information
+365,Fake customer authentication portal targeting user credentials,phishing,27-12-2020,fake customer authentication portal targeting user credentials
+280,Unknown domain potentially hosting misleading or malicious content,phishing,17-01-2025,unknown domain potentially hosting misleading or malicious content
+1051,compromised financial service credentials circulating online,financial_fraud,24-12-2022,compromised financial service credentials circulating online
+634,corporate account access credentials sold on cybercrime forum,credential_leak,22-10-2021,corporate account access credentials sold on cybercrime forum
+501,Malicious site offering fake job opportunities requesting personal information,phishing,19-09-2023,malicious site offering fake job opportunities requesting personal information
+413,Company networks compromised by ransomware operators,ransomware,18-06-2023,company networks compromised by ransomware operators
+814,large dataset leak exposing corporate records,database_dump,16-12-2020,large dataset leak exposing corporate records
+723,enterprise administrator passwords leaked after breach,credential_leak,04-03-2025,enterprise administrator passwords leaked after breach
+8,Corporate VPN credential list containing employee access details,credential_leak,07-06-2025,corporate vpn credential list containing employee access details
+682,database containing compromised enterprise authentication tokens,credential_leak,19-07-2023,database containing compromised enterprise authentication tokens
+366,Corporate document servers encrypted during malware attack,ransomware,25-03-2023,corporate document servers encrypted during malware attack
+1170,phishing portal collecting user login credentials,phishing,17-03-2023,phishing portal collecting user login credentials
+436,Compromised online banking accounts with transaction access listed on underground forum,financial_fraud,10-08-2023,compromised online banking accounts with transaction access listed on underground forum
+50,"200K user records exposed in Tech, Retail sector breach via lost media",database_dump,05-11-2020,200k user records exposed in tech retail sector breach via lost media
+625,enterprise employee credentials leaked on underground market,credential_leak,26-03-2021,enterprise employee credentials leaked on underground market
+500,283K user records exposed in Retail sector breach via poor security,database_dump,21-11-2025,283k user records exposed in retail sector breach via poor security
+1005,stolen merchant payment accounts circulating online,financial_fraud,02-09-2025,stolen merchant payment accounts circulating online
+207,Ransomware toolkit encrypting company database servers,ransomware,05-05-2023,ransomware toolkit encrypting company database servers
+210,Leaked ATM card data with PIN information circulating on hacking forum,financial_fraud,08-12-2025,leaked atm card data with pin information circulating on hacking forum
+941,enterprise system account database archive exposed online,database_dump,25-01-2023,enterprise system account database archive exposed online
+1257,malware encrypting enterprise storage systems,ransomware,12-01-2025,malware encrypting enterprise storage systems
+659,stolen login credentials for enterprise systems,credential_leak,20-06-2020,stolen login credentials for enterprise systems
+1223,enterprise infrastructure encrypted during ransomware campaign,ransomware,02-12-2021,enterprise infrastructure encrypted during ransomware campaign
+1030,compromised payment service credentials circulating online,financial_fraud,16-02-2024,compromised payment service credentials circulating online
+1245,enterprise networks disabled after ransomware attack,ransomware,04-06-2022,enterprise networks disabled after ransomware attack
+76,Remote work portal credentials obtained from compromised systems,credential_leak,24-10-2020,remote work portal credentials obtained from compromised systems
+471,344.6K user records exposed in Healthcare sector breach via lost media,database_dump,27-10-2022,344.6k user records exposed in healthcare sector breach via lost media
+846,company records database shared on underground forum,database_dump,20-04-2025,company records database shared on underground forum
+1127,fraudulent login form targeting banking customers,phishing,11-09-2022,fraudulent login form targeting banking customers
+1124,malicious login page impersonating enterprise email portal,phishing,22-07-2020,malicious login page impersonating enterprise email portal
+722,corporate network authentication tokens circulating online,credential_leak,17-09-2020,corporate network authentication tokens circulating online
+658,database containing corporate webmail passwords,credential_leak,19-07-2022,database containing corporate webmail passwords
+648,compromised ssh login credentials exposed online,credential_leak,18-11-2022,compromised ssh login credentials exposed online
+1077,phishing campaign targeting online banking customers,phishing,16-10-2020,phishing campaign targeting online banking customers
+1209,enterprise network storage encrypted by ransomware,ransomware,15-02-2021,enterprise network storage encrypted by ransomware
+860,customer database archive exposed online,database_dump,14-06-2023,customer database archive exposed online
+96,Cybercrime forum advertising hacked financial accounts,financial_fraud,24-06-2022,cybercrime forum advertising hacked financial accounts
+290,Compromised financial databases containing cardholder details exposed,financial_fraud,01-05-2022,compromised financial databases containing cardholder details exposed
+263,340M user records exposed in Data Broker sector breach via poor security,database_dump,05-10-2022,340m user records exposed in data broker sector breach via poor security
+1151,malicious login page impersonating financial platform,phishing,15-02-2021,malicious login page impersonating financial platform
+1198,enterprise infrastructure compromised by ransomware operators,ransomware,17-06-2025,enterprise infrastructure compromised by ransomware operators
+272,Encryption malware locking corporate file servers and databases,ransomware,09-12-2025,encryption malware locking corporate file servers and databases
+72,Transport database dump - 20K records leaked via hacked,database_dump,23-09-2025,transport database dump 20k records leaked via hacked
+880,enterprise customer data archive leaked online,database_dump,01-01-2020,enterprise customer data archive leaked online
+1213,corporate database storage encrypted by ransomware attack,ransomware,10-02-2022,corporate database storage encrypted by ransomware attack
+1017,compromised merchant accounts circulating in underground markets,financial_fraud,08-02-2020,compromised merchant accounts circulating in underground markets
+268,Phishing page disguised as customer support portal requesting identity verification,phishing,01-07-2024,phishing page disguised as customer support portal requesting identity verification
+37,Stolen online banking usernames and passwords shared on underground marketplaces,financial_fraud,04-01-2022,stolen online banking usernames and passwords shared on underground marketplaces
+126,1.6M user records exposed in Government sector breach via accidentally published,database_dump,28-04-2023,1.6m user records exposed in government sector breach via accidentally published
+361,Social Network data breach exposing 6M records caused by accidentally published,database_dump,05-06-2025,social network data breach exposing 6m records caused by accidentally published
+902,corporate client account database snapshot leaked online,database_dump,12-03-2022,corporate client account database snapshot leaked online
+12,Phishing website impersonating banking service verification page,phishing,18-10-2021,phishing website impersonating banking service verification page
+964,stolen debit card details available for illegal purchases,financial_fraud,10-11-2022,stolen debit card details available for illegal purchases
+333,Ransomware campaign targeting enterprise IT infrastructure,ransomware,01-04-2020,ransomware campaign targeting enterprise it infrastructure
+59,Fake banking login page hosted on compromised infrastructure,phishing,27-04-2020,fake banking login page hosted on compromised infrastructure
+695,stolen enterprise portal passwords exposed on underground forum,credential_leak,23-03-2025,stolen enterprise portal passwords exposed on underground forum
+418,Financial identity package including bank login and personal details,financial_fraud,06-11-2023,financial identity package including bank login and personal details
+1049,cybercriminal platform listing hacked payment service credentials,financial_fraud,27-09-2024,cybercriminal platform listing hacked payment service credentials
+820,corporate database export shared online,database_dump,03-10-2022,corporate database export shared online
+60,Stolen debit card information circulating in cybercrime communities,financial_fraud,13-03-2025,stolen debit card information circulating in cybercrime communities
+513,Retail data breach exposing 1.3M records caused by hacked,database_dump,21-06-2020,retail data breach exposing 1.3m records caused by hacked
+996,cybercrime forum selling compromised payment gateway logins,financial_fraud,24-10-2025,cybercrime forum selling compromised payment gateway logins
+70,Leaked transaction records from breached payment processing system,financial_fraud,01-03-2024,leaked transaction records from breached payment processing system
+740,enterprise login authentication credentials circulating online,credential_leak,22-12-2022,enterprise login authentication credentials circulating online
+150,Financial database dump - 2.6M records leaked via inside job,database_dump,12-11-2021,financial database dump 2.6m records leaked via inside job
+397,Fraud marketplace distributing stolen banking authentication credentials,financial_fraud,09-11-2023,fraud marketplace distributing stolen banking authentication credentials
+581,Fake online marketplace phishing site impersonating shopping services,phishing,05-11-2022,fake online marketplace phishing site impersonating shopping services
+660,enterprise cloud service passwords exposed online,credential_leak,12-11-2020,enterprise cloud service passwords exposed online
+211,Digital account login phishing kit capturing authentication details,phishing,19-04-2024,digital account login phishing kit capturing authentication details
+823,enterprise database dump exposing system records,database_dump,02-05-2024,enterprise database dump exposing system records
+1122,phishing portal requesting user authentication details,phishing,26-02-2020,phishing portal requesting user authentication details
+468,Corporate file servers locked by ransomware malware,ransomware,05-04-2020,corporate file servers locked by ransomware malware
+400,Fraud group selling fullz packages including SSN and bank account details,financial_fraud,15-11-2023,fraud group selling fullz packages including ssn and bank account details
+830,enterprise account database exposed on underground forums,database_dump,19-01-2021,enterprise account database exposed on underground forums
+1093,counterfeit website collecting account credentials,phishing,09-03-2020,counterfeit website collecting account credentials
+347,1.3M user records exposed in Energy sector breach via poor security,database_dump,20-07-2021,1.3m user records exposed in energy sector breach via poor security
+1207,corporate infrastructure disabled by ransomware attack,ransomware,13-12-2021,corporate infrastructure disabled by ransomware attack
+604,admin panel login credentials from compromised websites,credential_leak,26-06-2023,admin panel login credentials from compromised websites
+132,Malicious website impersonating secure payment platform login,phishing,19-08-2020,malicious website impersonating secure payment platform login
+1106,counterfeit portal requesting customer authentication details,phishing,20-01-2022,counterfeit portal requesting customer authentication details
+1141,fake verification page requesting user authentication,phishing,21-02-2020,fake verification page requesting user authentication
+586,3.9M user records exposed in Financial sector breach via lost media,database_dump,25-12-2025,3.9m user records exposed in financial sector breach via lost media
+396,Fake online marketplace phishing page impersonating legitimate store,phishing,08-01-2023,fake online marketplace phishing page impersonating legitimate store
+240,Fraudulent purchase confirmation phishing page targeting customers,phishing,12-02-2020,fraudulent purchase confirmation phishing page targeting customers
+232,Cybercriminal forum advertising stolen debit card databases,financial_fraud,21-04-2020,cybercriminal forum advertising stolen debit card databases
+759,corporate enterprise authentication credentials circulating online,credential_leak,26-01-2024,corporate enterprise authentication credentials circulating online
+159,Ransomware attack spreading across enterprise networks,ransomware,28-11-2022,ransomware attack spreading across enterprise networks
+962,stolen financial authentication data shared online,financial_fraud,02-12-2020,stolen financial authentication data shared online
+835,corporate data archive leak containing user information,database_dump,16-07-2021,corporate data archive leak containing user information
+536,Fraud operation targeting digital payment platforms,financial_fraud,15-05-2025,fraud operation targeting digital payment platforms
+1155,phishing campaign impersonating bank security alerts,phishing,22-10-2025,phishing campaign impersonating bank security alerts
+1259,enterprise network storage locked by encryption malware,ransomware,02-08-2022,enterprise network storage locked by encryption malware
+1230,enterprise backup servers encrypted during ransomware campaign,ransomware,27-11-2021,enterprise backup servers encrypted during ransomware campaign
+1211,enterprise backup servers attacked by encryption malware,ransomware,10-03-2025,enterprise backup servers attacked by encryption malware
+110,Compromised online banking credentials listed with account balance details,financial_fraud,17-12-2024,compromised online banking credentials listed with account balance details
+685,enterprise cloud login credentials circulating online,credential_leak,20-12-2023,enterprise cloud login credentials circulating online
+1039,cybercrime forum offering compromised merchant payment accounts,financial_fraud,08-12-2021,cybercrime forum offering compromised merchant payment accounts
+61,Potential scam ecommerce site impersonating luxury merchandise store,phishing,21-08-2022,potential scam ecommerce site impersonating luxury merchandise store
+889,corporate records database leak circulating online,database_dump,01-09-2024,corporate records database leak circulating online
+957,underground marketplace selling compromised banking logins,financial_fraud,24-12-2025,underground marketplace selling compromised banking logins
+74,Stolen credit card numbers with CVV and expiry dates available for sale,financial_fraud,03-02-2023,stolen credit card numbers with cvv and expiry dates available for sale
+488,Unauthorized financial account data shared in encrypted cybercrime channels,financial_fraud,05-10-2024,unauthorized financial account data shared in encrypted cybercrime channels
+1165,fraudulent login portal impersonating financial institution,phishing,19-05-2022,fraudulent login portal impersonating financial institution
+1183,enterprise backup servers encrypted during ransomware attack,ransomware,01-04-2022,enterprise backup servers encrypted during ransomware attack
+748,enterprise login credentials harvested through phishing,credential_leak,07-04-2025,enterprise login credentials harvested through phishing
+612,database containing leaked website admin passwords,credential_leak,02-03-2025,database containing leaked website admin passwords
+757,corporate enterprise login tokens leaked online,credential_leak,25-06-2021,corporate enterprise login tokens leaked online
+267,Phishing domain impersonating financial service login,phishing,08-03-2022,phishing domain impersonating financial service login
+474,9.4M user records exposed in Transport sector breach via hacked,database_dump,19-07-2023,9.4m user records exposed in transport sector breach via hacked
+1187,malware encrypting enterprise document repositories,ransomware,17-10-2023,malware encrypting enterprise document repositories
+1172,fraudulent website impersonating banking login portal,phishing,19-08-2020,fraudulent website impersonating banking login portal
+554,Corporate network access phishing page targeting employees,phishing,22-01-2021,corporate network access phishing page targeting employees
+633,compromised enterprise administrator passwords leaked,credential_leak,11-11-2021,compromised enterprise administrator passwords leaked
+971,hacked merchant payment accounts listed for sale,financial_fraud,04-01-2021,hacked merchant payment accounts listed for sale
+1009,illegal marketplace distributing stolen banking identities,financial_fraud,14-05-2022,illegal marketplace distributing stolen banking identities
+283,Malicious website sending fake security alerts to trick users into logging in,phishing,27-01-2024,malicious website sending fake security alerts to trick users into logging in
+691,employee login tokens exposed after malware attack,credential_leak,16-10-2023,employee login tokens exposed after malware attack
+1144,phishing email linking to fake financial service portal,phishing,27-09-2023,phishing email linking to fake financial service portal
+1200,enterprise servers attacked with file locking malware,ransomware,12-05-2023,enterprise servers attacked with file locking malware
+709,employee account passwords leaked online,credential_leak,09-12-2023,employee account passwords leaked online
+882,enterprise account information database circulating online,database_dump,01-08-2022,enterprise account information database circulating online
+668,employee account passwords leaked from breached system,credential_leak,10-09-2025,employee account passwords leaked from breached system
+24,Corporate systems infected with ransomware encryption malware,ransomware,03-04-2025,corporate systems infected with ransomware encryption malware
+845,enterprise database containing client profiles exposed,database_dump,02-05-2021,enterprise database containing client profiles exposed
+1181,ransomware operators infiltrating enterprise infrastructure,ransomware,05-11-2024,ransomware operators infiltrating enterprise infrastructure
+370,Government database dump - 251K records leaked via inside job,database_dump,07-02-2022,government database dump 251k records leaked via inside job
+233,File sharing platform phishing page collecting login information,phishing,25-11-2020,file sharing platform phishing page collecting login information
+638,corporate authentication data leaked from compromised systems,credential_leak,04-06-2020,corporate authentication data leaked from compromised systems
+1116,malicious website imitating digital wallet login page,phishing,17-05-2023,malicious website imitating digital wallet login page
+349,Fake email verification page capturing login details,phishing,04-08-2024,fake email verification page capturing login details
+687,enterprise user account passwords exposed online,credential_leak,11-05-2023,enterprise user account passwords exposed online
+876,database export exposing enterprise client profiles,database_dump,12-07-2023,database export exposing enterprise client profiles
+764,enterprise authentication passwords leaked online,credential_leak,27-04-2022,enterprise authentication passwords leaked online
+372,Bank login credentials with transaction history leaked online,financial_fraud,28-04-2021,bank login credentials with transaction history leaked online
+1250,ransomware infection spreading across enterprise infrastructure,ransomware,21-05-2021,ransomware infection spreading across enterprise infrastructure
+455,Fake enterprise login phishing kit with OTP bypass functionality,phishing,22-01-2020,fake enterprise login phishing kit with otp bypass functionality
+919,enterprise database backup archive containing account profiles,database_dump,13-07-2020,enterprise database backup archive containing account profiles
+266,Fraud operation distributing stolen banking login credentials in bulk,financial_fraud,09-09-2021,fraud operation distributing stolen banking login credentials in bulk
+297,Company data centers attacked by file locking malware,ransomware,03-09-2023,company data centers attacked by file locking malware
+1134,malicious login form targeting online banking accounts,phishing,17-08-2023,malicious login form targeting online banking accounts
+838,corporate account database leak shared online,database_dump,08-08-2024,corporate account database leak shared online
+1087,phishing campaign distributing fake login links,phishing,26-12-2024,phishing campaign distributing fake login links
+1020,fraud network distributing compromised payment card accounts,financial_fraud,14-05-2020,fraud network distributing compromised payment card accounts
+129,Fake online store login page harvesting credentials,phishing,15-10-2024,fake online store login page harvesting credentials
+198,900K user records exposed in Mobile Carrier sector breach via accidentally exposed,database_dump,20-08-2022,900k user records exposed in mobile carrier sector breach via accidentally exposed
+64,Unauthorized financial account access obtained through credential theft,financial_fraud,14-10-2021,unauthorized financial account access obtained through credential theft
+895,corporate database backup exposing internal company profiles,database_dump,16-07-2023,corporate database backup exposing internal company profiles
+810,breached system database exposing customer data,database_dump,08-02-2022,breached system database exposing customer data
+495,Healthcare database dump - 175.4K records leaked via poor security,database_dump,10-09-2021,healthcare database dump 175.4k records leaked via poor security
+1240,corporate data centers disabled by ransomware infection,ransomware,08-03-2021,corporate data centers disabled by ransomware infection
+377,Financial data breach exposing 3.3M records caused by lost media,database_dump,21-08-2023,financial data breach exposing 3.3m records caused by lost media
+807,internal database dump containing company records,database_dump,03-08-2023,internal database dump containing company records
+371,Subscription service accounts with premium access available,credential_leak,22-10-2022,subscription service accounts with premium access available
+985,fraud network distributing hacked payment service accounts,financial_fraud,08-05-2024,fraud network distributing hacked payment service accounts
+475,76M user records exposed in Financial sector breach via hacked,database_dump,18-07-2024,76m user records exposed in financial sector breach via hacked
+997,stolen financial authentication tokens used for account takeover,financial_fraud,16-07-2022,stolen financial authentication tokens used for account takeover
+933,enterprise corporate data export containing account information,database_dump,03-06-2020,enterprise corporate data export containing account information
+1193,corporate servers rendered inaccessible by ransomware,ransomware,02-08-2024,corporate servers rendered inaccessible by ransomware
+41,Company infrastructure infected with encryption malware,ransomware,22-06-2022,company infrastructure infected with encryption malware
+934,corporate enterprise records dataset circulating online,database_dump,19-09-2024,corporate enterprise records dataset circulating online
+71,Fraudsters offering stolen payment card data bundles,financial_fraud,06-09-2024,fraudsters offering stolen payment card data bundles
+973,compromised credit card information shared online,financial_fraud,10-02-2024,compromised credit card information shared online
+419,Phishing website mimicking ecommerce services,phishing,03-10-2024,phishing website mimicking ecommerce services
+457,Illegally obtained debit card numbers bundled with personal billing information,financial_fraud,04-05-2025,illegally obtained debit card numbers bundled with personal billing information
+376,Enterprise servers locked during ransomware campaign,ransomware,05-03-2022,enterprise servers locked during ransomware campaign
+884,enterprise corporate records repository leak exposing users,database_dump,01-11-2021,enterprise corporate records repository leak exposing users
+443,Fraud campaign targeting users through fake banking verification pages,financial_fraud,21-06-2021,fraud campaign targeting users through fake banking verification pages
+217,Fake service login page collecting passwords,phishing,22-11-2022,fake service login page collecting passwords
+137,Fraud network distributing stolen debit and credit card information,financial_fraud,06-03-2021,fraud network distributing stolen debit and credit card information
+1154,fake login page targeting corporate user accounts,phishing,26-09-2024,fake login page targeting corporate user accounts
+1078,fake ecommerce login portal collecting user credentials,phishing,07-01-2024,fake ecommerce login portal collecting user credentials
+878,enterprise system records database leak exposed online,database_dump,16-04-2021,enterprise system records database leak exposed online
+1219,malicious encryption software attacking corporate infrastructure,ransomware,11-10-2025,malicious encryption software attacking corporate infrastructure
+1261,enterprise backup storage encrypted during ransomware incident,ransomware,18-06-2021,enterprise backup storage encrypted during ransomware incident
+114,Fraud network distributing compromised debit card information to buyers,financial_fraud,04-03-2023,fraud network distributing compromised debit card information to buyers
+432,Compromised digital wallet accounts ready for unauthorized transactions,financial_fraud,20-03-2022,compromised digital wallet accounts ready for unauthorized transactions
+1130,phishing portal collecting digital wallet login details,phishing,24-02-2022,phishing portal collecting digital wallet login details
+1066,fraudulent email login page collecting user credentials,phishing,15-10-2021,fraudulent email login page collecting user credentials
+1013,compromised payment credentials circulating online,financial_fraud,23-05-2025,compromised payment credentials circulating online
+178,Telecommunications data breach exposing 320M records caused by poor security,database_dump,27-06-2022,telecommunications data breach exposing 320m records caused by poor security
+288,Phishing page pretending to be university login portal requesting student credentials,phishing,03-06-2025,phishing page pretending to be university login portal requesting student credentials
+901,enterprise data warehouse records circulating online,database_dump,13-08-2024,enterprise data warehouse records circulating online
+937,enterprise internal account database leak circulating online,database_dump,16-02-2025,enterprise internal account database leak circulating online
+582,Subscription service phishing page stealing user login credentials,phishing,21-12-2021,subscription service phishing page stealing user login credentials
+521,Company infrastructure locked by ransomware malware,ransomware,19-11-2024,company infrastructure locked by ransomware malware
+423,Database leak exposing credit card and billing information,financial_fraud,18-03-2025,database leak exposing credit card and billing information
+643,enterprise account passwords collected through phishing,credential_leak,11-03-2021,enterprise account passwords collected through phishing
+627,employee login credentials obtained through credential stealer,credential_leak,19-02-2025,employee login credentials obtained through credential stealer
+82,Online shopping payment phishing page capturing card information,phishing,22-04-2021,online shopping payment phishing page capturing card information
+672,corporate authentication passwords leaked online,credential_leak,08-04-2020,corporate authentication passwords leaked online
+1006,fraud group distributing compromised financial login credentials,financial_fraud,28-01-2024,fraud group distributing compromised financial login credentials
+216,Government database dump - 800K records leaked via stolen media,database_dump,16-07-2024,government database dump 800k records leaked via stolen media
+1145,fraudulent domain hosting counterfeit login form,phishing,01-03-2024,fraudulent domain hosting counterfeit login form
+600,combo list containing corporate email passwords,credential_leak,25-12-2023,combo list containing corporate email passwords
+219,Enterprise file systems disabled by data locking malware,ransomware,22-07-2025,enterprise file systems disabled by data locking malware
+192,Unauthorized banking session cookies used for account takeover,financial_fraud,19-09-2025,unauthorized banking session cookies used for account takeover
+1075,fraudulent portal impersonating corporate email service,phishing,19-08-2023,fraudulent portal impersonating corporate email service
+312,Healthcare database dump - 315K records leaked via poor security,database_dump,25-10-2020,healthcare database dump 315k records leaked via poor security
+799,database containing customer records shared online,database_dump,03-10-2021,database containing customer records shared online
+387,Enterprise systems encrypted by ransomware attack,ransomware,14-06-2024,enterprise systems encrypted by ransomware attack
+822,corporate data breach exposing account databases,database_dump,13-11-2021,corporate data breach exposing account databases
+1114,fraudulent login page collecting customer passwords,phishing,12-04-2023,fraudulent login page collecting customer passwords
+1273,enterprise network compromised by malicious encryption malware,ransomware,24-09-2023,enterprise network compromised by malicious encryption malware
+473,Phishing page imitating government portal requesting identity verification,phishing,19-11-2020,phishing page imitating government portal requesting identity verification
+206,Online scam distributing fake investment platforms to steal funds,financial_fraud,28-08-2022,online scam distributing fake investment platforms to steal funds
+264,Financial identity packages containing bank login and personal data,financial_fraud,02-02-2023,financial identity packages containing bank login and personal data
+1076,malicious login form requesting account password reset,phishing,22-02-2024,malicious login form requesting account password reset
+599,Compromised merchant payment processing accounts listed for sale,financial_fraud,27-04-2024,compromised merchant payment processing accounts listed for sale
+829,corporate system database dump shared online,database_dump,26-04-2021,corporate system database dump shared online
+688,corporate system login credentials circulating online,credential_leak,14-02-2020,corporate system login credentials circulating online
+1001,fraudsters selling stolen digital wallet access credentials,financial_fraud,08-08-2023,fraudsters selling stolen digital wallet access credentials
+131,database of verified webmail credentials available for download,credential_leak,02-10-2021,database of verified webmail credentials available for download
+75,Illegal marketplace distributing stolen financial login credentials,financial_fraud,06-04-2022,illegal marketplace distributing stolen financial login credentials
+955,cybercrime forum trading hacked financial service accounts,financial_fraud,17-06-2025,cybercrime forum trading hacked financial service accounts
+1131,fake enterprise login page capturing employee credentials,phishing,12-01-2025,fake enterprise login page capturing employee credentials
+584,Web data breach exposing 18M records caused by hacked,database_dump,18-08-2022,web data breach exposing 18m records caused by hacked
+1104,fake financial service website requesting password verification,phishing,22-01-2022,fake financial service website requesting password verification
+833,enterprise user profile database leaked online,database_dump,03-10-2023,enterprise user profile database leaked online
+867,database of enterprise client profiles leaked online,database_dump,20-01-2021,database of enterprise client profiles leaked online
+373,Fraud marketplace selling verified financial account credentials,financial_fraud,20-06-2025,fraud marketplace selling verified financial account credentials
+1113,fake banking portal requesting login authentication,phishing,03-08-2025,fake banking portal requesting login authentication
+33,Enterprise infrastructure breached by ransomware attackers,ransomware,27-03-2021,enterprise infrastructure breached by ransomware attackers
+52,Corporate systems attacked by ransomware operators,ransomware,01-03-2023,corporate systems attacked by ransomware operators
+545,Enterprise data centers attacked by ransomware malware,ransomware,07-02-2023,enterprise data centers attacked by ransomware malware
+1237,enterprise servers encrypted during malware attack,ransomware,26-10-2023,enterprise servers encrypted during malware attack
+487,14.9M user records exposed in Social Networking sector breach via hacked,database_dump,28-08-2023,14.9m user records exposed in social networking sector breach via hacked
+603,ssh credentials to enterprise infrastructure leaked,credential_leak,02-01-2023,ssh credentials to enterprise infrastructure leaked
+490,Enterprise systems locked by ransomware encryption malware,ransomware,12-02-2020,enterprise systems locked by ransomware encryption malware
+1125,fake password reset portal capturing login credentials,phishing,05-12-2023,fake password reset portal capturing login credentials
+29,Cloud storage login phishing page collecting account credentials,phishing,04-09-2021,cloud storage login phishing page collecting account credentials
+1086,malicious password reset page capturing user accounts,phishing,12-02-2021,malicious password reset page capturing user accounts
+1060,fraud group distributing compromised merchant payment credentials,financial_fraud,08-02-2020,fraud group distributing compromised merchant payment credentials
+699,database of enterprise account passwords circulating online,credential_leak,01-01-2025,database of enterprise account passwords circulating online
+751,database containing enterprise access passwords,credential_leak,14-05-2021,database containing enterprise access passwords
+734,enterprise login credentials circulating online,credential_leak,10-04-2024,enterprise login credentials circulating online
+817,breached corporate database containing account information,database_dump,10-05-2024,breached corporate database containing account information
+1057,compromised payment processor accounts listed for illegal transactions,financial_fraud,21-02-2023,compromised payment processor accounts listed for illegal transactions
+1064,fake banking login page requesting account verification,phishing,27-12-2021,fake banking login page requesting account verification
+157,Corporate webmail phishing page capturing employee login credentials,phishing,21-11-2021,corporate webmail phishing page capturing employee login credentials
+38,Corporate backup infrastructure compromised by ransomware malware,ransomware,09-06-2020,corporate backup infrastructure compromised by ransomware malware
+1099,phishing campaign targeting digital wallet users,phishing,14-09-2022,phishing campaign targeting digital wallet users
+871,corporate system database export circulating online,database_dump,25-07-2023,corporate system database export circulating online
+1014,stolen financial account information used for illegal transfers,financial_fraud,20-11-2021,stolen financial account information used for illegal transfers
+127,75K user records exposed in Healthcare sector breach via hacked,database_dump,16-11-2022,75k user records exposed in healthcare sector breach via hacked
+1085,fraudulent website mimicking enterprise login portal,phishing,15-06-2024,fraudulent website mimicking enterprise login portal
+1115,phishing campaign targeting corporate email accounts,phishing,01-02-2025,phishing campaign targeting corporate email accounts
+162,Retail data breach exposing 5M records caused by hacked,database_dump,03-11-2025,retail data breach exposing 5m records caused by hacked
+917,enterprise internal user accounts database circulating online,database_dump,23-10-2020,enterprise internal user accounts database circulating online
+1220,enterprise servers disabled by ransomware malware,ransomware,23-12-2024,enterprise servers disabled by ransomware malware
+309,Financial database dump - 7M records leaked via hacked,database_dump,08-03-2020,financial database dump 7m records leaked via hacked
+938,corporate system account records dataset shared online,database_dump,16-05-2025,corporate system account records dataset shared online
+550,Unauthorized access to payment gateway admin panels detected,financial_fraud,12-01-2025,unauthorized access to payment gateway admin panels detected
+1110,fake login portal impersonating ecommerce marketplace,phishing,18-02-2023,fake login portal impersonating ecommerce marketplace
+402,Malicious domain impersonating financial account verification page,phishing,18-10-2023,malicious domain impersonating financial account verification page
+215,Malicious website redirecting users to credential harvesting page,phishing,23-06-2022,malicious website redirecting users to credential harvesting page
+831,customer information dataset leaked from corporate systems,database_dump,02-12-2025,customer information dataset leaked from corporate systems
+517,Financial data breach exposing 1M records caused by inside job,database_dump,17-11-2024,financial data breach exposing 1m records caused by inside job
+197,108M user records exposed in Tech sector breach via poor security,database_dump,15-10-2021,108m user records exposed in tech sector breach via poor security
+1255,corporate network infrastructure locked by malware encryption,ransomware,21-03-2020,corporate network infrastructure locked by malware encryption
+258,Leaked banking authentication data shared in cybercrime communities,financial_fraud,01-04-2020,leaked banking authentication data shared in cybercrime communities
+243,Enterprise servers disabled by large scale encryption malware,ransomware,05-06-2021,enterprise servers disabled by large scale encryption malware
+1267,malicious ransomware spreading through enterprise network,ransomware,14-08-2025,malicious ransomware spreading through enterprise network
+332,Suspicious shopping website requesting payment verification,phishing,19-12-2022,suspicious shopping website requesting payment verification
+844,database containing corporate login records leaked,database_dump,25-08-2024,database containing corporate login records leaked
+573,Compromised banking application access used for unauthorized payments,financial_fraud,13-11-2023,compromised banking application access used for unauthorized payments
+703,corporate webmail authentication tokens leaked online,credential_leak,19-11-2025,corporate webmail authentication tokens leaked online
+980,illegal marketplace offering compromised banking accounts,financial_fraud,02-06-2025,illegal marketplace offering compromised banking accounts
+909,enterprise account information database archive leaked,database_dump,28-02-2021,enterprise account information database archive leaked
+906,corporate data export containing company account records circulating,database_dump,22-12-2025,corporate data export containing company account records circulating
+837,customer database records circulating on cybercrime forum,database_dump,14-08-2024,customer database records circulating on cybercrime forum
+555,Cybercriminals offering access to hacked cryptocurrency exchange accounts,financial_fraud,10-09-2023,cybercriminals offering access to hacked cryptocurrency exchange accounts
+1011,fraud network selling hacked merchant transaction accounts,financial_fraud,05-01-2023,fraud network selling hacked merchant transaction accounts
+930,corporate enterprise data dump containing account records,database_dump,08-06-2023,corporate enterprise data dump containing account records
+447,Malicious website requesting account confirmation information,phishing,02-07-2023,malicious website requesting account confirmation information
+558,Hacked financial service accounts listed with balance details,financial_fraud,20-05-2025,hacked financial service accounts listed with balance details
+992,compromised merchant payment accounts traded online,financial_fraud,09-09-2023,compromised merchant payment accounts traded online
+535,Corporate network infiltration leading to ransomware attack,ransomware,21-03-2023,corporate network infiltration leading to ransomware attack
+164,Corporate IT infrastructure compromised by ransomware attack,ransomware,14-06-2024,corporate it infrastructure compromised by ransomware attack
+635,enterprise user login credentials harvested through malware,credential_leak,10-03-2021,enterprise user login credentials harvested through malware
+1164,fake password reset website collecting account information,phishing,27-11-2023,fake password reset website collecting account information
+527,Military database dump - 260K records leaked via inside job,database_dump,20-10-2021,military database dump 260k records leaked via inside job
+923,enterprise corporate data repository exposing account profiles,database_dump,22-09-2023,enterprise corporate data repository exposing account profiles
+523,Fraudsters selling verified PayPal business accounts online,financial_fraud,23-12-2022,fraudsters selling verified paypal business accounts online
+128,Tech data breach exposing 152M records caused by hacked,database_dump,03-09-2022,tech data breach exposing 152m records caused by hacked
+98,Credential harvesting phishing page template targeting user logins,phishing,14-06-2025,credential harvesting phishing page template targeting user logins
+948,illegal trade of compromised digital wallet accounts,financial_fraud,15-04-2022,illegal trade of compromised digital wallet accounts
+328,Government data breach exposing 160K records caused by hacked,database_dump,19-10-2022,government data breach exposing 160k records caused by hacked
+90,Admin panel credentials from compromised websites available,credential_leak,28-06-2022,admin panel credentials from compromised websites available
+354,Web database dump - 1.5M records leaked via hacked,database_dump,13-06-2024,web database dump 1.5m records leaked via hacked
+269,Media data breach exposing 1.3M records caused by hacked,database_dump,23-11-2024,media data breach exposing 1.3m records caused by hacked
+811,enterprise records database circulating on hacking forums,database_dump,25-09-2024,enterprise records database circulating on hacking forums
+1167,phishing page targeting payment service users,phishing,14-03-2024,phishing page targeting payment service users
+393,Leaked financial account usernames and passwords collected through phishing attacks,financial_fraud,18-11-2022,leaked financial account usernames and passwords collected through phishing attacks
+117,Underground forum selling stolen financial login credentials,financial_fraud,18-05-2020,underground forum selling stolen financial login credentials
+279,Tech database dump - 275K records leaked via hacked,database_dump,09-06-2025,tech database dump 275k records leaked via hacked
+434,Web data breach exposing 2.5M records caused by hacked,database_dump,25-01-2020,web data breach exposing 2.5m records caused by hacked
+1126,phishing campaign impersonating customer support portal,phishing,15-09-2024,phishing campaign impersonating customer support portal
+949,cybercriminal group selling stolen financial identities,financial_fraud,16-06-2023,cybercriminal group selling stolen financial identities
+509,Suspicious website offering rewards requesting banking information,phishing,26-12-2023,suspicious website offering rewards requesting banking information
+735,corporate enterprise authentication credentials leaked,credential_leak,27-06-2023,corporate enterprise authentication credentials leaked
+956,fraudsters offering stolen debit card information,financial_fraud,03-10-2023,fraudsters offering stolen debit card information
+790,corporate login tokens circulating online,credential_leak,28-10-2022,corporate login tokens circulating online
+1147,malicious website requesting authentication tokens,phishing,13-10-2023,malicious website requesting authentication tokens
+1166,malicious site requesting account authentication,phishing,07-01-2023,malicious site requesting account authentication
+304,Corporate network breached during ransomware campaign,ransomware,17-06-2025,corporate network breached during ransomware campaign
+1221,corporate networks infiltrated by ransomware operators,ransomware,03-09-2022,corporate networks infiltrated by ransomware operators
+1173,fake account verification portal collecting passwords,phishing,23-04-2024,fake account verification portal collecting passwords
+1034,stolen credit card account records circulating online,financial_fraud,23-10-2023,stolen credit card account records circulating online
+1003,illegal sale of stolen credit card information,financial_fraud,10-12-2023,illegal sale of stolen credit card information
+1192,enterprise databases encrypted during malware attack,ransomware,23-12-2020,enterprise databases encrypted during malware attack
+1045,illegal marketplace selling hacked payment card accounts,financial_fraud,08-07-2020,illegal marketplace selling hacked payment card accounts
+156,Unauthorized access to digital payment profiles offered on hidden marketplaces,financial_fraud,13-12-2023,unauthorized access to digital payment profiles offered on hidden marketplaces
+732,employee enterprise access credentials leaked online,credential_leak,04-05-2025,employee enterprise access credentials leaked online
+958,compromised payment accounts used for unauthorized transfers,financial_fraud,09-12-2022,compromised payment accounts used for unauthorized transfers
+186,Fraud marketplace distributing stolen payment gateway credentials,financial_fraud,08-09-2024,fraud marketplace distributing stolen payment gateway credentials
+894,enterprise database export containing corporate account records,database_dump,11-11-2022,enterprise database export containing corporate account records
+330,Malware spreading across enterprise systems encrypting corporate data,ransomware,20-04-2022,malware spreading across enterprise systems encrypting corporate data
+256,363K user records exposed in Hotel sector breach via hacked,database_dump,12-11-2020,363k user records exposed in hotel sector breach via hacked
+519,Hacked digital wallet accounts listed for unauthorized transfers,financial_fraud,25-05-2024,hacked digital wallet accounts listed for unauthorized transfers
+912,company data storage repository leak exposing enterprise records,database_dump,02-07-2024,company data storage repository leak exposing enterprise records
+311,40K user records exposed in Telecoms sector breach via hacked,database_dump,27-09-2022,40k user records exposed in telecoms sector breach via hacked
+690,database containing leaked enterprise access passwords,credential_leak,23-02-2024,database containing leaked enterprise access passwords
+944,stolen credit card information available for illegal transactions,financial_fraud,01-03-2023,stolen credit card information available for illegal transactions
+610,combo list of social media account credentials,credential_leak,17-10-2023,combo list of social media account credentials
+585,Compromised credit card details including CVV circulating among cybercriminal groups,financial_fraud,26-02-2020,compromised credit card details including cvv circulating among cybercriminal groups
+420,Enterprise document storage locked by encryption malware,ransomware,02-07-2020,enterprise document storage locked by encryption malware
+642,corporate vpn login credentials posted online,credential_leak,11-07-2023,corporate vpn login credentials posted online
+1247,corporate storage servers encrypted during ransomware incident,ransomware,14-09-2021,corporate storage servers encrypted during ransomware incident
+818,customer database dump circulating online,database_dump,04-05-2020,customer database dump circulating online
+386,Company servers infected during ransomware campaign,ransomware,11-11-2022,company servers infected during ransomware campaign
+1186,ransomware deployment targeting corporate infrastructure,ransomware,21-03-2020,ransomware deployment targeting corporate infrastructure
+359,Malicious login form disguised as account security update page,phishing,09-06-2021,malicious login form disguised as account security update page
+484,Cybercriminal marketplace offering verified payment card information for sale,financial_fraud,28-09-2025,cybercriminal marketplace offering verified payment card information for sale
+87,Company storage infrastructure targeted by ransomware campaign,ransomware,01-09-2020,company storage infrastructure targeted by ransomware campaign
+427,Ransomware attack targeting enterprise data infrastructure,ransomware,27-07-2024,ransomware attack targeting enterprise data infrastructure
+179,Enterprise infrastructure encrypted by ransomware malware,ransomware,20-11-2022,enterprise infrastructure encrypted by ransomware malware
+661,employee account credentials circulating on hacking marketplace,credential_leak,09-12-2020,employee account credentials circulating on hacking marketplace
+907,enterprise internal database repository leak exposed online,database_dump,06-01-2023,enterprise internal database repository leak exposed online
+649,enterprise login credentials harvested through malware,credential_leak,11-11-2025,enterprise login credentials harvested through malware
+467,Ransomware locker encrypting company backup infrastructure,ransomware,06-11-2025,ransomware locker encrypting company backup infrastructure
+805,customer information database leaked after security incident,database_dump,23-05-2022,customer information database leaked after security incident
+54,Stolen credit card dumps packaged for illegal transactions,financial_fraud,17-05-2025,stolen credit card dumps packaged for illegal transactions
+404,Obfuscated phishing domain used for credential theft,phishing,15-06-2020,obfuscated phishing domain used for credential theft
+1153,fraudulent login portal imitating enterprise account system,phishing,13-10-2020,fraudulent login portal imitating enterprise account system
+218,Fraudulent portal imitating banking authentication system,phishing,16-04-2025,fraudulent portal imitating banking authentication system
+348,Suspicious domain potentially hosting phishing or scam content,phishing,28-09-2023,suspicious domain potentially hosting phishing or scam content
+1137,fake login portal impersonating payment gateway,phishing,09-05-2020,fake login portal impersonating payment gateway
+813,customer account database exposed during breach,database_dump,04-12-2022,customer account database exposed during breach
+124,Fraudulent page requesting credit card confirmation,phishing,12-07-2021,fraudulent page requesting credit card confirmation
+351,Database containing thousands of customer banking records exposed,financial_fraud,07-12-2020,database containing thousands of customer banking records exposed
+1224,corporate servers compromised by ransomware deployment,ransomware,12-04-2024,corporate servers compromised by ransomware deployment
+23,Financial data breach exposing 106M records caused by misconfigured storage,database_dump,06-01-2023,financial data breach exposing 106m records caused by misconfigured storage
+430,Compromised financial service accounts used for illegal transactions,financial_fraud,22-12-2021,compromised financial service accounts used for illegal transactions
+1105,phishing email campaign linking to fraudulent login portal,phishing,15-09-2025,phishing email campaign linking to fraudulent login portal
+539,Healthcare data breach exposing 10M records caused by hacked,database_dump,09-08-2020,healthcare data breach exposing 10m records caused by hacked
+704,enterprise access passwords harvested through malware,credential_leak,05-05-2021,enterprise access passwords harvested through malware
+3,Phishing campaign using fake marketplace domain to harvest credentials,phishing,10-06-2024,phishing campaign using fake marketplace domain to harvest credentials
+166,Hacked digital payment service accounts ready for resale,financial_fraud,06-09-2024,hacked digital payment service accounts ready for resale
+489,Professional networking login phishing page harvesting user credentials,phishing,02-07-2025,professional networking login phishing page harvesting user credentials
+946,compromised paypal accounts listed for fraudulent transfers,financial_fraud,26-05-2022,compromised paypal accounts listed for fraudulent transfers
+433,Retail database dump - 1.4M records leaked via hacked,database_dump,24-09-2021,retail database dump 1.4m records leaked via hacked
+669,corporate login credentials harvested through malware,credential_leak,07-11-2023,corporate login credentials harvested through malware
+990,fraud group selling compromised online payment accounts,financial_fraud,08-04-2023,fraud group selling compromised online payment accounts
+212,Suspicious online casino themed phishing site targeting financial information,phishing,08-03-2021,suspicious online casino themed phishing site targeting financial information
+172,Bank account login credentials with balance information offered for sale on underground forum,financial_fraud,19-01-2023,bank account login credentials with balance information offered for sale on underground forum
+854,enterprise client records database leaked online,database_dump,06-07-2021,enterprise client records database leaked online
+681,enterprise user passwords harvested through phishing,credential_leak,20-07-2022,enterprise user passwords harvested through phishing
+1043,fraudsters advertising stolen credit card account information,financial_fraud,09-09-2021,fraudsters advertising stolen credit card account information
+136,Database leak exposing thousands of customer payment records from a breached system,financial_fraud,08-07-2022,database leak exposing thousands of customer payment records from a breached system
+664,database of compromised enterprise accounts shared online,credential_leak,25-11-2021,database of compromised enterprise accounts shared online
+1269,enterprise systems compromised by ransomware attack,ransomware,28-12-2022,enterprise systems compromised by ransomware attack
+15,Enterprise communication platform phishing kit targeting staff accounts,phishing,28-06-2021,enterprise communication platform phishing kit targeting staff accounts
+449,Compromised financial system access being traded among cybercriminal groups,financial_fraud,18-06-2022,compromised financial system access being traded among cybercriminal groups
+592,Restaurant database dump - 2M records leaked via hacked,database_dump,23-02-2022,restaurant database dump 2m records leaked via hacked
+79,Corporate database servers encrypted by advanced malware,ransomware,14-08-2025,corporate database servers encrypted by advanced malware
+1055,fraud network selling compromised financial login profiles,financial_fraud,17-10-2022,fraud network selling compromised financial login profiles
+679,cloud admin login credentials exposed online,credential_leak,13-04-2020,cloud admin login credentials exposed online
+144,File locking malware targeting corporate backup infrastructure,ransomware,03-11-2020,file locking malware targeting corporate backup infrastructure
+273,Phishing page hosted through link aggregation platform redirecting to credential harvesting site,phishing,09-09-2022,phishing page hosted through link aggregation platform redirecting to credential harvesting site
+896,enterprise system records repository leak exposed online,database_dump,20-05-2023,enterprise system records repository leak exposed online
+1052,illegal marketplace selling stolen merchant payment credentials,financial_fraud,23-08-2025,illegal marketplace selling stolen merchant payment credentials
+746,enterprise access credentials circulating online,credential_leak,18-12-2022,enterprise access credentials circulating online
+395,Gaming platform login credentials with verified access levels,credential_leak,23-04-2024,gaming platform login credentials with verified access levels
+1068,phishing campaign sending fake account security alerts,phishing,03-11-2020,phishing campaign sending fake account security alerts
+622,enterprise server ssh login credentials exposed,credential_leak,19-07-2025,enterprise server ssh login credentials exposed
+851,leaked corporate dataset containing customer profiles,database_dump,08-06-2022,leaked corporate dataset containing customer profiles
+1196,enterprise file systems encrypted during ransomware incident,ransomware,25-11-2024,enterprise file systems encrypted during ransomware incident
+532,Account verification phishing page designed to collect user passwords,phishing,11-03-2023,account verification phishing page designed to collect user passwords
+1074,phishing site mimicking social media login page,phishing,19-05-2023,phishing site mimicking social media login page
+951,underground market listing hacked banking credentials,financial_fraud,16-01-2021,underground market listing hacked banking credentials
+1101,malicious domain redirecting victims to fake login site,phishing,17-11-2020,malicious domain redirecting victims to fake login site
+571,Ransomware operators targeting corporate backup servers,ransomware,16-08-2024,ransomware operators targeting corporate backup servers
+1139,malicious domain hosting credential harvesting page,phishing,09-12-2021,malicious domain hosting credential harvesting page
+624,corporate authentication credentials extracted from breach,credential_leak,25-07-2022,corporate authentication credentials extracted from breach
+1146,fake banking login interface capturing user credentials,phishing,12-02-2023,fake banking login interface capturing user credentials
+920,corporate enterprise data storage leak exposing records,database_dump,24-10-2024,corporate enterprise data storage leak exposing records
+853,corporate internal records database circulating online,database_dump,02-04-2020,corporate internal records database circulating online
+225,Fraud operation targeting online payment systems,financial_fraud,27-07-2021,fraud operation targeting online payment systems
+939,enterprise data repository archive exposing client records,database_dump,23-11-2023,enterprise data repository archive exposing client records
+161,Suspicious domain impersonating tax payment portal requesting financial information,phishing,19-03-2024,suspicious domain impersonating tax payment portal requesting financial information
+577,Corporate storage systems encrypted by ransomware toolkit,ransomware,05-12-2023,corporate storage systems encrypted by ransomware toolkit
+251,Shopping data breach exposing 510K records caused by inside job,database_dump,19-06-2024,shopping data breach exposing 510k records caused by inside job
+399,Premium streaming service accounts with active subscriptions included,credential_leak,03-02-2022,premium streaming service accounts with active subscriptions included
+21,Compromised online banking accounts from multiple countries,financial_fraud,06-09-2023,compromised online banking accounts from multiple countries
+469,Fraud operation targeting e-commerce payment systems,financial_fraud,25-04-2023,fraud operation targeting e commerce payment systems
+1129,counterfeit login page imitating payment service portal,phishing,01-11-2020,counterfeit login page imitating payment service portal
+452,Corporate infrastructure attacked with malicious encryption software,ransomware,22-03-2020,corporate infrastructure attacked with malicious encryption software
+1023,illegal sale of stolen payment card authentication data,financial_fraud,22-11-2020,illegal sale of stolen payment card authentication data
+843,corporate database records leaked from breached server,database_dump,22-12-2023,corporate database records leaked from breached server
+1109,fraudulent website requesting account confirmation,phishing,06-10-2020,fraudulent website requesting account confirmation
+1150,fake account verification portal requesting passwords,phishing,25-08-2020,fake account verification portal requesting passwords
+1079,phishing email linking to malicious login page,phishing,13-08-2020,phishing email linking to malicious login page
+120,Government database dump - 123.5K records leaked via accidentally published,database_dump,22-11-2022,government database dump 123.5k records leaked via accidentally published
+300,Ransomware toolkit attacking enterprise systems,ransomware,28-02-2022,ransomware toolkit attacking enterprise systems
+677,employee access credentials circulating in hacking community,credential_leak,04-07-2020,employee access credentials circulating in hacking community
+220,114K user records exposed in Telecoms sector breach via hacked,database_dump,21-05-2024,114k user records exposed in telecoms sector breach via hacked
+739,corporate authentication tokens exposed online,credential_leak,26-08-2024,corporate authentication tokens exposed online
+1084,phishing domain hosting fake banking authentication page,phishing,26-06-2022,phishing domain hosting fake banking authentication page
+1251,corporate network compromised by ransomware malware,ransomware,08-05-2023,corporate network compromised by ransomware malware
+409,Stolen credit card database with CVV and billing address available for fraud,financial_fraud,15-04-2023,stolen credit card database with cvv and billing address available for fraud
+914,corporate system records archive leak exposing user data,database_dump,28-02-2024,corporate system records archive leak exposing user data
+314,Cloud storage account combo list with active login tokens,credential_leak,21-10-2023,cloud storage account combo list with active login tokens
+1156,counterfeit login portal collecting authentication credentials,phishing,05-04-2023,counterfeit login portal collecting authentication credentials
+684,corporate network administrator passwords leaked,credential_leak,23-01-2025,corporate network administrator passwords leaked
+959,stolen banking session tokens used for financial theft,financial_fraud,28-12-2024,stolen banking session tokens used for financial theft
+191,Database containing cardholder billing information leaked on underground sites,financial_fraud,28-02-2020,database containing cardholder billing information leaked on underground sites
+1025,cybercriminal group distributing compromised banking login accounts,financial_fraud,19-12-2023,cybercriminal group distributing compromised banking login accounts
+707,corporate administrator passwords circulating on underground forum,credential_leak,15-11-2020,corporate administrator passwords circulating on underground forum
+630,database containing stolen enterprise account credentials,credential_leak,24-08-2024,database containing stolen enterprise account credentials
+970,fraud network selling compromised online banking accounts,financial_fraud,18-03-2024,fraud network selling compromised online banking accounts
+594,Compromised banking applications used to perform unauthorized payments,financial_fraud,26-10-2024,compromised banking applications used to perform unauthorized payments
+1241,enterprise servers encrypted after malware deployment,ransomware,26-11-2023,enterprise servers encrypted after malware deployment
+1028,stolen merchant account credentials used for financial fraud,financial_fraud,19-06-2025,stolen merchant account credentials used for financial fraud
+362,Malicious redirect page hiding credential harvesting destination,phishing,16-06-2022,malicious redirect page hiding credential harvesting destination
+678,enterprise authentication passwords extracted during breach,credential_leak,13-11-2022,enterprise authentication passwords extracted during breach
+1253,malicious ransomware campaign targeting enterprise infrastructure,ransomware,13-03-2023,malicious ransomware campaign targeting enterprise infrastructure
+697,corporate employee authentication passwords leaked,credential_leak,05-01-2021,corporate employee authentication passwords leaked
+77,Phishing page disguised as secure payment verification form,phishing,09-06-2022,phishing page disguised as secure payment verification form
+549,Corporate servers encrypted by ransomware malware,ransomware,08-06-2024,corporate servers encrypted by ransomware malware
+428,Cybercriminals advertising stolen banking session data for account takeover,financial_fraud,05-04-2024,cybercriminals advertising stolen banking session data for account takeover
+719,enterprise account passwords circulating online,credential_leak,07-09-2025,enterprise account passwords circulating online
+1008,stolen financial account passwords used for fraud,financial_fraud,12-06-2025,stolen financial account passwords used for fraud
+696,enterprise server login credentials circulating online,credential_leak,21-09-2023,enterprise server login credentials circulating online
+485,Fraudulent banking themed website asking users to verify account details,phishing,28-01-2025,fraudulent banking themed website asking users to verify account details
+1228,enterprise storage servers locked by ransomware malware,ransomware,22-02-2022,enterprise storage servers locked by ransomware malware
+743,database containing corporate access credentials,credential_leak,19-11-2024,database containing corporate access credentials
+773,enterprise login tokens circulating online,credential_leak,25-10-2021,enterprise login tokens circulating online
+1242,malicious ransomware spreading across corporate network,ransomware,28-09-2025,malicious ransomware spreading across corporate network
+121,Special Public Corporation data breach exposing 1.3M records caused by hacked,database_dump,06-12-2022,special public corporation data breach exposing 1.3m records caused by hacked
+1215,malware encrypting company storage infrastructure,ransomware,15-04-2024,malware encrypting company storage infrastructure
+721,enterprise employee login passwords exposed online,credential_leak,22-04-2021,enterprise employee login passwords exposed online
+609,enterprise authentication tokens leaked after breach,credential_leak,02-05-2022,enterprise authentication tokens leaked after breach
+847,corporate data storage repository leak exposing records,database_dump,27-05-2020,corporate data storage repository leak exposing records
+608,stolen cloud service login credentials posted online,credential_leak,19-07-2024,stolen cloud service login credentials posted online
+711,enterprise authentication tokens leaked after compromise,credential_leak,13-01-2025,enterprise authentication tokens leaked after compromise
+1149,counterfeit login website harvesting customer accounts,phishing,22-12-2022,counterfeit login website harvesting customer accounts
+761,database containing enterprise authentication credentials,credential_leak,03-01-2022,database containing enterprise authentication credentials
+804,database breach exposing subscriber records,database_dump,28-01-2023,database breach exposing subscriber records
+916,corporate enterprise data repository dump exposed,database_dump,24-07-2022,corporate enterprise data repository dump exposed
+213,Database breach revealing payment card numbers and cardholder details,financial_fraud,16-06-2021,database breach revealing payment card numbers and cardholder details
+567,Ransomware encryption tool targeting enterprise servers,ransomware,25-05-2024,ransomware encryption tool targeting enterprise servers
+1047,fraud network advertising compromised merchant transaction accounts,financial_fraud,12-06-2025,fraud network advertising compromised merchant transaction accounts
+796,enterprise data breach exposing internal database records,database_dump,13-04-2021,enterprise data breach exposing internal database records
+122,Online banking phishing kit targeting financial account users,phishing,16-10-2021,online banking phishing kit targeting financial account users
+752,enterprise authentication tokens exposed online,credential_leak,17-01-2024,enterprise authentication tokens exposed online
+1069,fake login portal capturing customer passwords,phishing,16-08-2020,fake login portal capturing customer passwords
+694,enterprise authentication tokens shared online,credential_leak,24-08-2022,enterprise authentication tokens shared online
+515,Corporate systems compromised during ransomware campaign,ransomware,10-07-2021,corporate systems compromised during ransomware campaign
+1103,phishing page impersonating email service login,phishing,11-08-2020,phishing page impersonating email service login
+478,Suspicious website impersonating mobile service provider requesting account updates,phishing,01-12-2020,suspicious website impersonating mobile service provider requesting account updates
+254,Financial database dump - 720K records leaked via hacked,database_dump,10-08-2020,financial database dump 720k records leaked via hacked
+715,enterprise login tokens circulating in cybercrime markets,credential_leak,21-06-2022,enterprise login tokens circulating in cybercrime markets
+737,database containing enterprise login credentials,credential_leak,09-07-2025,database containing enterprise login credentials
+983,compromised merchant accounts circulating on underground market,financial_fraud,13-02-2022,compromised merchant accounts circulating on underground market
+1226,ransomware attack spreading across corporate systems,ransomware,02-03-2025,ransomware attack spreading across corporate systems
+1062,cybercriminal market listing hacked financial service profiles,financial_fraud,06-04-2023,cybercriminal market listing hacked financial service profiles
+994,fraudsters advertising hacked financial service accounts,financial_fraud,11-08-2024,fraudsters advertising hacked financial service accounts
+650,database of corporate passwords leaked online,credential_leak,13-03-2021,database of corporate passwords leaked online
+47,Suspicious setup page potentially used for phishing or malware distribution,phishing,17-05-2023,suspicious setup page potentially used for phishing or malware distribution
+898,enterprise data repository database leak exposing profiles,database_dump,20-04-2021,enterprise data repository database leak exposing profiles
+1258,corporate database servers attacked by ransomware operators,ransomware,26-02-2022,corporate database servers attacked by ransomware operators
+656,corporate employee login credentials leaked online,credential_leak,22-05-2024,corporate employee login credentials leaked online
+514,Database leak exposing customer payment and banking information,financial_fraud,27-11-2020,database leak exposing customer payment and banking information
+632,vpn authentication credentials circulating online,credential_leak,23-08-2023,vpn authentication credentials circulating online
+1040,fraud network selling hacked digital wallet access credentials,financial_fraud,26-10-2020,fraud network selling hacked digital wallet access credentials
+379,110K user records exposed in Energy sector breach via hacked,database_dump,15-01-2025,110k user records exposed in energy sector breach via hacked
+149,Stolen financial authentication data shared on underground forum,financial_fraud,12-08-2023,stolen financial authentication data shared on underground forum
+148,Malicious website pretending to be technical support service requesting login information,phishing,19-03-2022,malicious website pretending to be technical support service requesting login information
+580,Tech database dump - 1M records leaked via hacked,database_dump,01-12-2023,tech database dump 1m records leaked via hacked
+294,Stolen credit card dump with CVV and billing details available for sale,financial_fraud,01-03-2023,stolen credit card dump with cvv and billing details available for sale
+410,Illicit sale of prepaid card numbers with associated authentication details,financial_fraud,01-03-2024,illicit sale of prepaid card numbers with associated authentication details
+1024,stolen financial account databases traded online,financial_fraud,05-04-2025,stolen financial account databases traded online
+183,Fake banking security update page collecting credentials,phishing,22-02-2021,fake banking security update page collecting credentials
+1161,counterfeit login system impersonating financial platform,phishing,15-10-2021,counterfeit login system impersonating financial platform
+692,enterprise administrator login credentials circulating online,credential_leak,04-03-2020,enterprise administrator login credentials circulating online
+482,Corporate networks infiltrated by ransomware attackers,ransomware,24-02-2020,corporate networks infiltrated by ransomware attackers
+45,Ransomware attack targeting corporate file servers,ransomware,04-01-2024,ransomware attack targeting corporate file servers

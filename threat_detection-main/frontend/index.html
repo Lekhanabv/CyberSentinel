@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>CyberSentinel Security Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+<h2>CyberSentinel</h2>
+
+<ul>
+<li>Dashboard</li>
+</ul>
+
+</div>
+
+
+<!-- MAIN -->
+<div class="main">
+
+<h1>Security Operations Dashboard</h1>
+
+
+<!-- ALERT BAR -->
+<div class="alert-bar">
+
+<div class="alert-title">
+🚨 Live Alerts
+<div class="controls">
+
+<button onclick="startAlerts()">Start</button>
+<button onclick="pauseAlerts()">Pause</button>
+
+</div>
+</div>
+
+
+<div id="liveAlert">
+Waiting for alerts...
+</div>
+
+</div>
+
+
+<!-- THREAT TABLE -->
+<div class="panel">
+
+
+
+<tbody id="threatTable"></tbody>
+
+</table>
+
+</div>
+
+
+<!-- ALERT HISTORY -->
+<div class="panel">
+
+<h2>Alert History</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Text</th>
+<th>Category</th>
+<th>Confidence</th>
+</tr>
+</thead>
+
+<tbody id="alertHistory"></tbody>
+
+</table>
+
+</div>
+
+
+</div>
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
